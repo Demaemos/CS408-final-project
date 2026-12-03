@@ -20,7 +20,7 @@
                       th:text="'ESRB ' + ${game.esrbRating}">ESRB</span>
             </div>
 
-            <div style="max-height:16rem">   
+            <div style="max-height:32rem">   
                 <img class="img-fluid rounded-4 game-detail-art mb-4"
                      th:src="${game.coverImage != null and !#strings.isEmpty(game.coverImage)} ? ${game.coverImage} : @{/images/game-world.svg}"
                      th:alt="${game.title} + ' artwork'">
