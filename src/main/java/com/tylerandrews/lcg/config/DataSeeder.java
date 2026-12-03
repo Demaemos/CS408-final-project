@@ -216,7 +216,9 @@ public class DataSeeder implements CommandLineRunner {
         game.setDescription(description);
         game.setReleaseStatus(status);
         game.setEsrbRating(esrbRating);
-        game.setReleaseDate(releaseDate);
+        if (releaseDate != null) {
+            game.setReleaseDate(releaseDate);
+        }
         game.setCoverImage("/images/game-world.svg");
         for (String name : genreNames) {
             game.getGenres().add(genre(name));
