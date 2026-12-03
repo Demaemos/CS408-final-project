@@ -26,12 +26,6 @@ replay_pid*
 # additional ignores
 *.pem
 .env
-target/*
-!target/classes/
-target/classes/*
-!target/classes/static/
-target/classes/static/*
-!target/classes/static/images/
 
 src/Full Stack Project Specification.md
 .vscode/settings.json
