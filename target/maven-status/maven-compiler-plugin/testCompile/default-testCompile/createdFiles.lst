@@ -1,7 +1,0 @@
-com\tylerandrews\lcg\controller\PageControllerTest.class
-com\tylerandrews\lcg\AccountFlowTest.class
-com\tylerandrews\lcg\service\GameServiceTest.class
-com\tylerandrews\lcg\repository\GameRepositoryTest.class
-com\tylerandrews\lcg\service\UserServiceTest.class
-com\tylerandrews\lcg\AdminControllerTest.class
-com\tylerandrews\lcg\LcgApplicationTests.class
