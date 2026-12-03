@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="com.tylerandrews.lcg.controller.PageControllerTest" time="1.374" tests="21" errors="0" skipped="0" failures="0" flakes="0">
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="com.tylerandrews.lcg.controller.PageControllerTest" time="0.972" tests="21" errors="0" skipped="0" failures="0" flakes="0">
   <properties>
     <property name="java.specification.version" value="27"/>
     <property name="sun.cpu.isalist" value="amd64"/>
@@ -17,7 +17,7 @@
     <property name="sun.java.launcher" value="SUN_STANDARD"/>
     <property name="user.country" value="US"/>
     <property name="sun.boot.library.path" value="C:\Program Files\OpenJDK\jdk-27.0.1.1\bin"/>
-    <property name="sun.java.command" value="C:\Users\tylerandrews\AppData\Local\Temp\surefire8363092416556630820\surefirebooter-20261203145513963_3.jar C:\Users\tylerandrews\AppData\Local\Temp\surefire8363092416556630820 2026-12-03T14-55-13_841-jvmRun1 surefire-20261203145513963_1tmp surefire_0-20261203145513963_2tmp"/>
+    <property name="sun.java.command" value="C:\Users\tylerandrews\AppData\Local\Temp\surefire15302969388540829323\surefirebooter-20261203150154618_3.jar C:\Users\tylerandrews\AppData\Local\Temp\surefire15302969388540829323 2026-12-03T15-01-54_508-jvmRun1 surefire-20261203150154618_1tmp surefire_0-20261203150154618_2tmp"/>
     <property name="jdk.debug" value="release"/>
     <property name="surefire.test.class.path" value="C:\Users\tylerandrews\UltimateSchoolFolder\CS408_FullStackDev\finalProjectMasterfolder\CS408-final-project\target\test-classes;C:\Users\tylerandrews\UltimateSchoolFolder\CS408_FullStackDev\finalProjectMasterfolder\CS408-final-project\target\classes;C:\Users\tylerandrews\.m2\repository\org\springframework\boot\spring-boot-h2console\4.1.1\spring-boot-h2console-4.1.1.jar;C:\Users\tylerandrews\.m2\repository\org\springframework\boot\spring-boot\4.1.1\spring-boot-4.1.1.jar;C:\Users\tylerandrews\.m2\repository\org\springframework\spring-core\7.0.9\spring-core-7.0.9.jar;C:\Users\tylerandrews\.m2\repository\commons-logging\commons-logging\1.3.6\commons-logging-1.3.6.jar;C:\Users\tylerandrews\.m2\repository\org\jspecify\jspecify\1.0.1\jspecify-1.0.1.jar;C:\Users\tylerandrews\.m2\repository\org\springframework\spring-context\7.0.9\spring-context-7.0.9.jar;C:\Users\tylerandrews\.m2\repository\org\springframework\spring-aop\7.0.9\spring-aop-7.0.9.jar;C:\Users\tylerandrews\.m2\repository\org\springframework\spring-beans\7.0.9\spring-beans-7.0.9.jar;C:\Users\tylerandrews\.m2\repository\org\springframework\spring-expression\7.0.9\spring-expression-7.0.9.jar;C:\Users\tylerandrews\.m2\repository\io\micrometer\micrometer-observation\1.17.1\micrometer-observation-1.17.1.jar;C:\Users\tylerandrews\.m2\repository\io\micrometer\micrometer-commons\1.17.1\micrometer-commons-1.17.1.jar;C:\Users\tylerandrews\.m2\repository\org\springframework\boot\spring-boot-starter-data-jpa\4.1.1\spring-boot-starter-data-jpa-4.1.1.jar;C:\Users\tylerandrews\.m2\repository\org\springframework\boot\spring-boot-starter\4.1.1\spring-boot-starter-4.1.1.jar;C:\Users\tylerandrews\.m2\repository\org\springframework\boot\spring-boot-starter-logging\4.1.1\spring-boot-starter-logging-4.1.1.jar;C:\Users\tylerandrews\.m2\repository\ch\qos\logback\logback-classic\1.5.38\logback-classic-1.5.38.jar;C:\Users\tylerandrews\.m2\repository\ch\qos\logback\logback-core\1.5.38\logback-core-1.5.38.jar;C:\Users\tylerandrews\.m2\repository\org\apache\logging\log4j\log4j-to-slf4j\2.25.5\log4j-to-slf4j-2.25.5.jar;C:\Users\tylerandrews\.m2\repository\org\apache\logging\log4j\log4j-api\2.25.5\log4j-api-2.25.5.jar;C:\Users\tylerandrews\.m2\repository\org\slf4j\jul-to-slf4j\2.0.18\jul-to-slf4j-2.0.18.jar;C:\Users\tylerandrews\.m2\repository\org\springframework\boot\spring-boot-autoconfigure\4.1.1\spring-boot-autoconfigure-4.1.1.jar;C:\Users\tylerandrews\.m2\repository\jakarta\annotation\jakarta.annotation-api\3.0.0\jakarta.annotation-api-3.0.0.jar;C:\Users\tylerandrews\.m2\repository\org\yaml\snakeyaml\2.6\snakeyaml-2.6.jar;C:\Users\tylerandrews\.m2\repository\org\springframework\boot\spring-boot-starter-jdbc\4.1.1\spring-boot-starter-jdbc-4.1.1.jar;C:\Users\tylerandrews\.m2\repository\com\zaxxer\HikariCP\7.0.2\HikariCP-7.0.2.jar;C:\Users\tylerandrews\.m2\repository\org\slf4j\slf4j-api\2.0.18\slf4j-api-2.0.18.jar;C:\Users\tylerandrews\.m2\repository\org\springframework\boot\spring-boot-data-jpa\4.1.1\spring-boot-data-jpa-4.1.1.jar;C:\Users\tylerandrews\.m2\repository\org\springframework\boot\spring-boot-data-commons\4.1.1\spring-boot-data-commons-4.1.1.jar;C:\Users\tylerandrews\.m2\repository\org\springframework\boot\spring-boot-persistence\4.1.1\spring-boot-persistence-4.1.1.jar;C:\Users\tylerandrews\.m2\repository\org\springframework\data\spring-data-commons\4.1.1\spring-data-commons-4.1.1.jar;C:\Users\tylerandrews\.m2\repository\org\springframework\boot\spring-boot-hibernate\4.1.1\spring-boot-hibernate-4.1.1.jar;C:\Users\tylerandrews\.m2\repository\org\springframework\boot\spring-boot-jpa\4.1.1\spring-boot-jpa-4.1.1.jar;C:\Users\tylerandrews\.m2\repository\jakarta\persistence\jakarta.persistence-api\3.2.0\jakarta.persistence-api-3.2.0.jar;C:\Users\tylerandrews\.m2\repository\org\hibernate\orm\hibernate-core\7.4.5.Final\hibernate-core-7.4.5.Final.jar;C:\Users\tylerandrews\.m2\repository\jakarta\transaction\jakarta.transaction-api\2.0.1\jakarta.transaction-api-2.0.1.jar;C:\Users\tylerandrews\.m2\repository\org\hibernate\models\hibernate-models\1.1.1\hibernate-models-1.1.1.jar;C:\Users\tylerandrews\.m2\repository\org\glassfish\jaxb\jaxb-runtime\4.0.9\jaxb-runtime-4.0.9.jar;C:\Users\tylerandrews\.m2\repository\org\glassfish\jaxb\jaxb-core\4.0.9\jaxb-core-4.0.9.jar;C:\Users\tylerandrews\.m2\repository\org\eclipse\angus\angus-activation\2.0.3\angus-activation-2.0.3.jar;C:\Users\tylerandrews\.m2\repository\org\glassfish\jaxb\txw2\4.0.9\txw2-4.0.9.jar;C:\Users\tylerandrews\.m2\repository\com\sun\istack\istack-commons-runtime\4.1.2\istack-commons-runtime-4.1.2.jar;C:\Users\tylerandrews\.m2\repository\jakarta\inject\jakarta.inject-api\2.0.1\jakarta.inject-api-2.0.1.jar;C:\Users\tylerandrews\.m2\repository\org\springframework\spring-orm\7.0.9\spring-orm-7.0.9.jar;C:\Users\tylerandrews\.m2\repository\org\springframework\data\spring-data-jpa\4.1.1\spring-data-jpa-4.1.1.jar;C:\Users\tylerandrews\.m2\repository\org\springframework\spring-tx\7.0.9\spring-tx-7.0.9.jar;C:\Users\tylerandrews\.m2\repository\org\antlr\antlr4-runtime\4.13.2\antlr4-runtime-4.13.2.jar;C:\Users\tylerandrews\.m2\repository\org\springframework\spring-aspects\7.0.9\spring-aspects-7.0.9.jar;C:\Users\tylerandrews\.m2\repository\org\aspectj\aspectjweaver\1.9.25.1\aspectjweaver-1.9.25.1.jar;C:\Users\tylerandrews\.m2\repository\org\springframework\boot\spring-boot-jdbc\4.1.1\spring-boot-jdbc-4.1.1.jar;C:\Users\tylerandrews\.m2\repository\org\springframework\boot\spring-boot-sql\4.1.1\spring-boot-sql-4.1.1.jar;C:\Users\tylerandrews\.m2\repository\org\springframework\boot\spring-boot-transaction\4.1.1\spring-boot-transaction-4.1.1.jar;C:\Users\tylerandrews\.m2\repository\org\springframework\spring-jdbc\7.0.9\spring-jdbc-7.0.9.jar;C:\Users\tylerandrews\.m2\repository\org\springframework\boot\spring-boot-starter-thymeleaf\4.1.1\spring-boot-starter-thymeleaf-4.1.1.jar;C:\Users\tylerandrews\.m2\repository\org\springframework\boot\spring-boot-thymeleaf\4.1.1\spring-boot-thymeleaf-4.1.1.jar;C:\Users\tylerandrews\.m2\repository\org\thymeleaf\thymeleaf-spring6\3.1.5.RELEASE\thymeleaf-spring6-3.1.5.RELEASE.jar;C:\Users\tylerandrews\.m2\repository\org\thymeleaf\thymeleaf\3.1.5.RELEASE\thymeleaf-3.1.5.RELEASE.jar;C:\Users\tylerandrews\.m2\repository\org\attoparser\attoparser\2.0.7.RELEASE\attoparser-2.0.7.RELEASE.jar;C:\Users\tylerandrews\.m2\repository\org\unbescape\unbescape\1.1.6.RELEASE\unbescape-1.1.6.RELEASE.jar;C:\Users\tylerandrews\.m2\repository\org\springframework\spring-web\7.0.9\spring-web-7.0.9.jar;C:\Users\tylerandrews\.m2\repository\org\springframework\boot\spring-boot-starter-validation\4.1.1\spring-boot-starter-validation-4.1.1.jar;C:\Users\tylerandrews\.m2\repository\org\springframework\boot\spring-boot-validation\4.1.1\spring-boot-validation-4.1.1.jar;C:\Users\tylerandrews\.m2\repository\org\apache\tomcat\embed\tomcat-embed-el\11.0.24\tomcat-embed-el-11.0.24.jar;C:\Users\tylerandrews\.m2\repository\org\hibernate\validator\hibernate-validator\9.1.3.Final\hibernate-validator-9.1.3.Final.jar;C:\Users\tylerandrews\.m2\repository\jakarta\validation\jakarta.validation-api\3.1.1\jakarta.validation-api-3.1.1.jar;C:\Users\tylerandrews\.m2\repository\org\jboss\logging\jboss-logging\3.6.3.Final\jboss-logging-3.6.3.Final.jar;C:\Users\tylerandrews\.m2\repository\com\fasterxml\classmate\1.7.3\classmate-1.7.3.jar;C:\Users\tylerandrews\.m2\repository\org\springframework\boot\spring-boot-starter-webmvc\4.1.1\spring-boot-starter-webmvc-4.1.1.jar;C:\Users\tylerandrews\.m2\repository\org\springframework\boot\spring-boot-starter-jackson\4.1.1\spring-boot-starter-jackson-4.1.1.jar;C:\Users\tylerandrews\.m2\repository\org\springframework\boot\spring-boot-jackson\4.1.1\spring-boot-jackson-4.1.1.jar;C:\Users\tylerandrews\.m2\repository\tools\jackson\core\jackson-databind\3.1.5\jackson-databind-3.1.5.jar;C:\Users\tylerandrews\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.21\jackson-annotations-2.21.jar;C:\Users\tylerandrews\.m2\repository\tools\jackson\core\jackson-core\3.1.5\jackson-core-3.1.5.jar;C:\Users\tylerandrews\.m2\repository\org\springframework\boot\spring-boot-starter-tomcat\4.1.1\spring-boot-starter-tomcat-4.1.1.jar;C:\Users\tylerandrews\.m2\repository\org\springframework\boot\spring-boot-starter-tomcat-runtime\4.1.1\spring-boot-starter-tomcat-runtime-4.1.1.jar;C:\Users\tylerandrews\.m2\repository\org\apache\tomcat\embed\tomcat-embed-core\11.0.24\tomcat-embed-core-11.0.24.jar;C:\Users\tylerandrews\.m2\repository\org\apache\tomcat\embed\tomcat-embed-websocket\11.0.24\tomcat-embed-websocket-11.0.24.jar;C:\Users\tylerandrews\.m2\repository\org\springframework\boot\spring-boot-tomcat\4.1.1\spring-boot-tomcat-4.1.1.jar;C:\Users\tylerandrews\.m2\repository\org\springframework\boot\spring-boot-http-converter\4.1.1\spring-boot-http-converter-4.1.1.jar;C:\Users\tylerandrews\.m2\repository\org\springframework\boot\spring-boot-webmvc\4.1.1\spring-boot-webmvc-4.1.1.jar;C:\Users\tylerandrews\.m2\repository\org\springframework\boot\spring-boot-servlet\4.1.1\spring-boot-servlet-4.1.1.jar;C:\Users\tylerandrews\.m2\repository\org\springframework\spring-webmvc\7.0.9\spring-webmvc-7.0.9.jar;C:\Users\tylerandrews\.m2\repository\com\h2database\h2\2.4.240\h2-2.4.240.jar;C:\Users\tylerandrews\.m2\repository\com\mysql\mysql-connector-j\9.7.0\mysql-connector-j-9.7.0.jar;C:\Users\tylerandrews\.m2\repository\org\springframework\boot\spring-boot-starter-data-jpa-test\4.1.1\spring-boot-starter-data-jpa-test-4.1.1.jar;C:\Users\tylerandrews\.m2\repository\org\springframework\boot\spring-boot-starter-test\4.1.1\spring-boot-starter-test-4.1.1.jar;C:\Users\tylerandrews\.m2\repository\org\springframework\boot\spring-boot-test\4.1.1\spring-boot-test-4.1.1.jar;C:\Users\tylerandrews\.m2\repository\org\springframework\boot\spring-boot-test-autoconfigure\4.1.1\spring-boot-test-autoconfigure-4.1.1.jar;C:\Users\tylerandrews\.m2\repository\com\jayway\jsonpath\json-path\2.10.0\json-path-2.10.0.jar;C:\Users\tylerandrews\.m2\repository\jakarta\xml\bind\jakarta.xml.bind-api\4.0.5\jakarta.xml.bind-api-4.0.5.jar;C:\Users\tylerandrews\.m2\repository\jakarta\activation\jakarta.activation-api\2.1.4\jakarta.activation-api-2.1.4.jar;C:\Users\tylerandrews\.m2\repository\net\minidev\json-smart\2.6.0\json-smart-2.6.0.jar;C:\Users\tylerandrews\.m2\repository\net\minidev\accessors-smart\2.6.0\accessors-smart-2.6.0.jar;C:\Users\tylerandrews\.m2\repository\org\ow2\asm\asm\9.7.1\asm-9.7.1.jar;C:\Users\tylerandrews\.m2\repository\org\assertj\assertj-core\3.27.7\assertj-core-3.27.7.jar;C:\Users\tylerandrews\.m2\repository\net\bytebuddy\byte-buddy\1.18.11\byte-buddy-1.18.11.jar;C:\Users\tylerandrews\.m2\repository\org\awaitility\awaitility\4.3.0\awaitility-4.3.0.jar;C:\Users\tylerandrews\.m2\repository\org\hamcrest\hamcrest\3.0\hamcrest-3.0.jar;C:\Users\tylerandrews\.m2\repository\org\junit\jupiter\junit-jupiter\6.0.3\junit-jupiter-6.0.3.jar;C:\Users\tylerandrews\.m2\repository\org\junit\jupiter\junit-jupiter-api\6.0.3\junit-jupiter-api-6.0.3.jar;C:\Users\tylerandrews\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\tylerandrews\.m2\repository\org\junit\platform\junit-platform-commons\6.0.3\junit-platform-commons-6.0.3.jar;C:\Users\tylerandrews\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\tylerandrews\.m2\repository\org\junit\jupiter\junit-jupiter-params\6.0.3\junit-jupiter-params-6.0.3.jar;C:\Users\tylerandrews\.m2\repository\org\junit\jupiter\junit-jupiter-engine\6.0.3\junit-jupiter-engine-6.0.3.jar;C:\Users\tylerandrews\.m2\repository\org\junit\platform\junit-platform-engine\6.0.3\junit-platform-engine-6.0.3.jar;C:\Users\tylerandrews\.m2\repository\org\mockito\mockito-core\5.23.0\mockito-core-5.23.0.jar;C:\Users\tylerandrews\.m2\repository\net\bytebuddy\byte-buddy-agent\1.18.11\byte-buddy-agent-1.18.11.jar;C:\Users\tylerandrews\.m2\repository\org\objenesis\objenesis\3.3\objenesis-3.3.jar;C:\Users\tylerandrews\.m2\repository\org\mockito\mockito-junit-jupiter\5.23.0\mockito-junit-jupiter-5.23.0.jar;C:\Users\tylerandrews\.m2\repository\org\skyscreamer\jsonassert\1.5.3\jsonassert-1.5.3.jar;C:\Users\tylerandrews\.m2\repository\com\vaadin\external\google\android-json\0.0.20131108.vaadin1\android-json-0.0.20131108.vaadin1.jar;C:\Users\tylerandrews\.m2\repository\org\springframework\spring-test\7.0.9\spring-test-7.0.9.jar;C:\Users\tylerandrews\.m2\repository\org\xmlunit\xmlunit-core\2.11.0\xmlunit-core-2.11.0.jar;C:\Users\tylerandrews\.m2\repository\org\springframework\boot\spring-boot-starter-jdbc-test\4.1.1\spring-boot-starter-jdbc-test-4.1.1.jar;C:\Users\tylerandrews\.m2\repository\org\springframework\boot\spring-boot-jdbc-test\4.1.1\spring-boot-jdbc-test-4.1.1.jar;C:\Users\tylerandrews\.m2\repository\org\springframework\boot\spring-boot-data-jpa-test\4.1.1\spring-boot-data-jpa-test-4.1.1.jar;C:\Users\tylerandrews\.m2\repository\org\springframework\boot\spring-boot-jpa-test\4.1.1\spring-boot-jpa-test-4.1.1.jar;C:\Users\tylerandrews\.m2\repository\org\springframework\boot\spring-boot-starter-thymeleaf-test\4.1.1\spring-boot-starter-thymeleaf-test-4.1.1.jar;C:\Users\tylerandrews\.m2\repository\org\springframework\boot\spring-boot-starter-validation-test\4.1.1\spring-boot-starter-validation-test-4.1.1.jar;C:\Users\tylerandrews\.m2\repository\org\springframework\boot\spring-boot-starter-webmvc-test\4.1.1\spring-boot-starter-webmvc-test-4.1.1.jar;C:\Users\tylerandrews\.m2\repository\org\springframework\boot\spring-boot-starter-jackson-test\4.1.1\spring-boot-starter-jackson-test-4.1.1.jar;C:\Users\tylerandrews\.m2\repository\org\springframework\boot\spring-boot-webmvc-test\4.1.1\spring-boot-webmvc-test-4.1.1.jar;C:\Users\tylerandrews\.m2\repository\org\springframework\boot\spring-boot-web-server\4.1.1\spring-boot-web-server-4.1.1.jar;C:\Users\tylerandrews\.m2\repository\org\springframework\boot\spring-boot-resttestclient\4.1.1\spring-boot-resttestclient-4.1.1.jar;C:\Users\tylerandrews\.m2\repository\org\springframework\security\spring-security-crypto\7.1.1\spring-security-crypto-7.1.1.jar;"/>
     <property name="sun.cpu.endian" value="little"/>
@@ -34,7 +34,7 @@
     <property name="java.specification.name" value="Java Platform API Specification"/>
     <property name="FILE_LOG_CHARSET" value="UTF-8"/>
     <property name="java.awt.headless" value="true"/>
-    <property name="surefire.real.class.path" value="C:\Users\tylerandrews\AppData\Local\Temp\surefire8363092416556630820\surefirebooter-20261203145513963_3.jar"/>
+    <property name="surefire.real.class.path" value="C:\Users\tylerandrews\AppData\Local\Temp\surefire15302969388540829323\surefirebooter-20261203150154618_3.jar"/>
     <property name="user.script" value=""/>
     <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
     <property name="java.runtime.version" value="27.0.1.1+4-22"/>
@@ -53,7 +53,7 @@
     <property name="user.dir" value="C:\Users\tylerandrews\UltimateSchoolFolder\CS408_FullStackDev\finalProjectMasterfolder\CS408-final-project"/>
     <property name="os.arch" value="amd64"/>
     <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
-    <property name="PID" value="19752"/>
+    <property name="PID" value="27088"/>
     <property name="sun.os.patch.level" value=""/>
     <property name="CONSOLE_LOG_CHARSET" value="UTF-8"/>
     <property name="native.encoding" value="Cp1252"/>
@@ -67,134 +67,134 @@
     <property name="java.class.version" value="71.0"/>
     <property name="LOGGED_APPLICATION_NAME" value="[lcg] "/>
   </properties>
-  <testcase name="newsPageLoadsWithPostsAndTagFilterSupport" classname="com.tylerandrews.lcg.controller.PageControllerTest" time="0.059">
-    <system-out><![CDATA[2026-12-03T14:55:22.791-07:00  INFO 19752 --- [lcg] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.tylerandrews.lcg.controller.PageControllerTest]: PageControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
-2026-12-03T14:55:22.815-07:00  INFO 19752 --- [lcg] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.tylerandrews.lcg.LcgApplication for test class com.tylerandrews.lcg.controller.PageControllerTest
-2026-12-03T14:55:22.816-07:00  INFO 19752 --- [lcg] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.tylerandrews.lcg.controller.PageControllerTest]: PageControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
-2026-12-03T14:55:22.818-07:00  INFO 19752 --- [lcg] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.tylerandrews.lcg.LcgApplication for test class com.tylerandrews.lcg.controller.PageControllerTest
-2026-12-03T14:55:22.825-07:00  INFO 19752 --- [lcg] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
-2026-12-03T14:55:22.825-07:00  INFO 19752 --- [lcg] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
-2026-12-03T14:55:22.826-07:00  INFO 19752 --- [lcg] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+  <testcase name="newsPageLoadsWithPostsAndTagFilterSupport" classname="com.tylerandrews.lcg.controller.PageControllerTest" time="0.043">
+    <system-out><![CDATA[2026-12-03T15:02:03.241-07:00  INFO 27088 --- [lcg] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.tylerandrews.lcg.controller.PageControllerTest]: PageControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-03T15:02:03.262-07:00  INFO 27088 --- [lcg] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.tylerandrews.lcg.LcgApplication for test class com.tylerandrews.lcg.controller.PageControllerTest
+2026-12-03T15:02:03.263-07:00  INFO 27088 --- [lcg] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.tylerandrews.lcg.controller.PageControllerTest]: PageControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-03T15:02:03.265-07:00  INFO 27088 --- [lcg] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.tylerandrews.lcg.LcgApplication for test class com.tylerandrews.lcg.controller.PageControllerTest
+2026-12-03T15:02:03.269-07:00  INFO 27088 --- [lcg] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-03T15:02:03.269-07:00  INFO 27088 --- [lcg] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-03T15:02:03.269-07:00  INFO 27088 --- [lcg] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 0 ms
 ]]></system-out>
   </testcase>
-  <testcase name="aboutPageLoadsWithTeam" classname="com.tylerandrews.lcg.controller.PageControllerTest" time="0.03">
-    <system-out><![CDATA[2026-12-03T14:55:22.885-07:00  INFO 19752 --- [lcg] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
-2026-12-03T14:55:22.885-07:00  INFO 19752 --- [lcg] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
-2026-12-03T14:55:22.886-07:00  INFO 19752 --- [lcg] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+  <testcase name="aboutPageLoadsWithTeam" classname="com.tylerandrews.lcg.controller.PageControllerTest" time="0.017">
+    <system-out><![CDATA[2026-12-03T15:02:03.312-07:00  INFO 27088 --- [lcg] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-03T15:02:03.312-07:00  INFO 27088 --- [lcg] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-03T15:02:03.312-07:00  INFO 27088 --- [lcg] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 0 ms
 ]]></system-out>
   </testcase>
-  <testcase name="homePageLoads" classname="com.tylerandrews.lcg.controller.PageControllerTest" time="0.044">
-    <system-out><![CDATA[2026-12-03T14:55:22.920-07:00  INFO 19752 --- [lcg] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
-2026-12-03T14:55:22.920-07:00  INFO 19752 --- [lcg] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
-2026-12-03T14:55:22.921-07:00  INFO 19752 --- [lcg] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 0 ms
+  <testcase name="homePageLoads" classname="com.tylerandrews.lcg.controller.PageControllerTest" time="0.024">
+    <system-out><![CDATA[2026-12-03T15:02:03.331-07:00  INFO 27088 --- [lcg] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-03T15:02:03.331-07:00  INFO 27088 --- [lcg] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-03T15:02:03.332-07:00  INFO 27088 --- [lcg] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
 ]]></system-out>
   </testcase>
-  <testcase name="catalogSearchWithNoMatchShowsNoGames" classname="com.tylerandrews.lcg.controller.PageControllerTest" time="0.068">
-    <system-out><![CDATA[2026-12-03T14:55:22.967-07:00  INFO 19752 --- [lcg] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
-2026-12-03T14:55:22.967-07:00  INFO 19752 --- [lcg] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
-2026-12-03T14:55:22.968-07:00  INFO 19752 --- [lcg] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+  <testcase name="catalogSearchWithNoMatchShowsNoGames" classname="com.tylerandrews.lcg.controller.PageControllerTest" time="0.035">
+    <system-out><![CDATA[2026-12-03T15:02:03.357-07:00  INFO 27088 --- [lcg] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-03T15:02:03.357-07:00  INFO 27088 --- [lcg] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-03T15:02:03.357-07:00  INFO 27088 --- [lcg] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 0 ms
 ]]></system-out>
   </testcase>
-  <testcase name="customNotFoundPageRendersForServletErrorDispatch" classname="com.tylerandrews.lcg.controller.PageControllerTest" time="0.024">
-    <system-out><![CDATA[2026-12-03T14:55:23.035-07:00  INFO 19752 --- [lcg] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
-2026-12-03T14:55:23.035-07:00  INFO 19752 --- [lcg] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
-2026-12-03T14:55:23.036-07:00  INFO 19752 --- [lcg] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+  <testcase name="customNotFoundPageRendersForServletErrorDispatch" classname="com.tylerandrews.lcg.controller.PageControllerTest" time="0.016">
+    <system-out><![CDATA[2026-12-03T15:02:03.392-07:00  INFO 27088 --- [lcg] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-03T15:02:03.392-07:00  INFO 27088 --- [lcg] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-03T15:02:03.393-07:00  INFO 27088 --- [lcg] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
 ]]></system-out>
   </testcase>
-  <testcase name="careerFiltersReturnOnlyMatchingOpenRoles" classname="com.tylerandrews.lcg.controller.PageControllerTest" time="0.043">
-    <system-out><![CDATA[2026-12-03T14:55:23.062-07:00  INFO 19752 --- [lcg] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
-2026-12-03T14:55:23.063-07:00  INFO 19752 --- [lcg] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
-2026-12-03T14:55:23.064-07:00  INFO 19752 --- [lcg] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+  <testcase name="careerFiltersReturnOnlyMatchingOpenRoles" classname="com.tylerandrews.lcg.controller.PageControllerTest" time="0.029">
+    <system-out><![CDATA[2026-12-03T15:02:03.410-07:00  INFO 27088 --- [lcg] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-03T15:02:03.410-07:00  INFO 27088 --- [lcg] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-03T15:02:03.411-07:00  INFO 27088 --- [lcg] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
 ]]></system-out>
   </testcase>
-  <testcase name="careerPageLoadsAndJobDetailIsAvailable" classname="com.tylerandrews.lcg.controller.PageControllerTest" time="0.044">
-    <system-out><![CDATA[2026-12-03T14:55:23.108-07:00  INFO 19752 --- [lcg] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
-2026-12-03T14:55:23.108-07:00  INFO 19752 --- [lcg] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
-2026-12-03T14:55:23.110-07:00  INFO 19752 --- [lcg] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 2 ms
+  <testcase name="careerPageLoadsAndJobDetailIsAvailable" classname="com.tylerandrews.lcg.controller.PageControllerTest" time="0.023">
+    <system-out><![CDATA[2026-12-03T15:02:03.440-07:00  INFO 27088 --- [lcg] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-03T15:02:03.441-07:00  INFO 27088 --- [lcg] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-03T15:02:03.441-07:00  INFO 27088 --- [lcg] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 0 ms
 ]]></system-out>
   </testcase>
-  <testcase name="healthEndpointReturnsOk" classname="com.tylerandrews.lcg.controller.PageControllerTest" time="0.014">
-    <system-out><![CDATA[2026-12-03T14:55:23.153-07:00  INFO 19752 --- [lcg] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
-2026-12-03T14:55:23.153-07:00  INFO 19752 --- [lcg] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
-2026-12-03T14:55:23.154-07:00  INFO 19752 --- [lcg] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+  <testcase name="healthEndpointReturnsOk" classname="com.tylerandrews.lcg.controller.PageControllerTest" time="0.011">
+    <system-out><![CDATA[2026-12-03T15:02:03.464-07:00  INFO 27088 --- [lcg] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-03T15:02:03.464-07:00  INFO 27088 --- [lcg] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-03T15:02:03.466-07:00  INFO 27088 --- [lcg] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
 ]]></system-out>
   </testcase>
-  <testcase name="loggedInUsersCanPostAndDeleteComments" classname="com.tylerandrews.lcg.controller.PageControllerTest" time="0.125">
-    <system-out><![CDATA[2026-12-03T14:55:23.169-07:00  INFO 19752 --- [lcg] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
-2026-12-03T14:55:23.169-07:00  INFO 19752 --- [lcg] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
-2026-12-03T14:55:23.170-07:00  INFO 19752 --- [lcg] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+  <testcase name="loggedInUsersCanPostAndDeleteComments" classname="com.tylerandrews.lcg.controller.PageControllerTest" time="0.075">
+    <system-out><![CDATA[2026-12-03T15:02:03.476-07:00  INFO 27088 --- [lcg] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-03T15:02:03.476-07:00  INFO 27088 --- [lcg] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-03T15:02:03.476-07:00  INFO 27088 --- [lcg] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 0 ms
 ]]></system-out>
   </testcase>
-  <testcase name="contactTicketsAreValidatedAndPersistedForAdminManagement" classname="com.tylerandrews.lcg.controller.PageControllerTest" time="0.169">
-    <system-out><![CDATA[2026-12-03T14:55:23.295-07:00  INFO 19752 --- [lcg] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
-2026-12-03T14:55:23.295-07:00  INFO 19752 --- [lcg] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
-2026-12-03T14:55:23.296-07:00  INFO 19752 --- [lcg] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+  <testcase name="contactTicketsAreValidatedAndPersistedForAdminManagement" classname="com.tylerandrews.lcg.controller.PageControllerTest" time="0.12">
+    <system-out><![CDATA[2026-12-03T15:02:03.553-07:00  INFO 27088 --- [lcg] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-03T15:02:03.553-07:00  INFO 27088 --- [lcg] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-03T15:02:03.554-07:00  INFO 27088 --- [lcg] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 0 ms
 ]]></system-out>
   </testcase>
-  <testcase name="applicantsCanSubmitLookupAndWithdrawAnApplication" classname="com.tylerandrews.lcg.controller.PageControllerTest" time="0.039">
-    <system-out><![CDATA[2026-12-03T14:55:23.463-07:00  INFO 19752 --- [lcg] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
-2026-12-03T14:55:23.463-07:00  INFO 19752 --- [lcg] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
-2026-12-03T14:55:23.464-07:00  INFO 19752 --- [lcg] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+  <testcase name="applicantsCanSubmitLookupAndWithdrawAnApplication" classname="com.tylerandrews.lcg.controller.PageControllerTest" time="0.029">
+    <system-out><![CDATA[2026-12-03T15:02:03.674-07:00  INFO 27088 --- [lcg] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-03T15:02:03.674-07:00  INFO 27088 --- [lcg] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-03T15:02:03.674-07:00  INFO 27088 --- [lcg] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 0 ms
 ]]></system-out>
   </testcase>
-  <testcase name="commentsAndApplicationsRemainAvailableAfterLogout" classname="com.tylerandrews.lcg.controller.PageControllerTest" time="0.142">
-    <system-out><![CDATA[2026-12-03T14:55:23.504-07:00  INFO 19752 --- [lcg] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
-2026-12-03T14:55:23.505-07:00  INFO 19752 --- [lcg] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
-2026-12-03T14:55:23.506-07:00  INFO 19752 --- [lcg] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+  <testcase name="commentsAndApplicationsRemainAvailableAfterLogout" classname="com.tylerandrews.lcg.controller.PageControllerTest" time="0.112">
+    <system-out><![CDATA[2026-12-03T15:02:03.704-07:00  INFO 27088 --- [lcg] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-03T15:02:03.704-07:00  INFO 27088 --- [lcg] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-03T15:02:03.704-07:00  INFO 27088 --- [lcg] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 0 ms
 ]]></system-out>
   </testcase>
-  <testcase name="adminsCanDeleteCommentsButCannotEditThem" classname="com.tylerandrews.lcg.controller.PageControllerTest" time="0.182">
-    <system-out><![CDATA[2026-12-03T14:55:23.647-07:00  INFO 19752 --- [lcg] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
-2026-12-03T14:55:23.648-07:00  INFO 19752 --- [lcg] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
-2026-12-03T14:55:23.649-07:00  INFO 19752 --- [lcg] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+  <testcase name="adminsCanDeleteCommentsButCannotEditThem" classname="com.tylerandrews.lcg.controller.PageControllerTest" time="0.134">
+    <system-out><![CDATA[2026-12-03T15:02:03.816-07:00  INFO 27088 --- [lcg] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-03T15:02:03.817-07:00  INFO 27088 --- [lcg] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-03T15:02:03.817-07:00  INFO 27088 --- [lcg] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 0 ms
 ]]></system-out>
   </testcase>
-  <testcase name="communityShowsPersistedCommentsAndFiltersByGame" classname="com.tylerandrews.lcg.controller.PageControllerTest" time="0.097">
-    <system-out><![CDATA[2026-12-03T14:55:23.830-07:00  INFO 19752 --- [lcg] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
-2026-12-03T14:55:23.830-07:00  INFO 19752 --- [lcg] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
-2026-12-03T14:55:23.831-07:00  INFO 19752 --- [lcg] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+  <testcase name="communityShowsPersistedCommentsAndFiltersByGame" classname="com.tylerandrews.lcg.controller.PageControllerTest" time="0.079">
+    <system-out><![CDATA[2026-12-03T15:02:03.951-07:00  INFO 27088 --- [lcg] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-03T15:02:03.951-07:00  INFO 27088 --- [lcg] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-03T15:02:03.952-07:00  INFO 27088 --- [lcg] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
 ]]></system-out>
   </testcase>
-  <testcase name="catalogPageLoadsWithLookups" classname="com.tylerandrews.lcg.controller.PageControllerTest" time="0.025">
-    <system-out><![CDATA[2026-12-03T14:55:23.931-07:00  INFO 19752 --- [lcg] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
-2026-12-03T14:55:23.931-07:00  INFO 19752 --- [lcg] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
-2026-12-03T14:55:23.932-07:00  INFO 19752 --- [lcg] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+  <testcase name="catalogPageLoadsWithLookups" classname="com.tylerandrews.lcg.controller.PageControllerTest" time="0.018">
+    <system-out><![CDATA[2026-12-03T15:02:04.031-07:00  INFO 27088 --- [lcg] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-03T15:02:04.032-07:00  INFO 27088 --- [lcg] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-03T15:02:04.032-07:00  INFO 27088 --- [lcg] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 0 ms
 ]]></system-out>
   </testcase>
-  <testcase name="gameDetailPageLoadsForASeededGame" classname="com.tylerandrews.lcg.controller.PageControllerTest" time="0.011">
-    <system-out><![CDATA[2026-12-03T14:55:23.956-07:00  INFO 19752 --- [lcg] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
-2026-12-03T14:55:23.956-07:00  INFO 19752 --- [lcg] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
-2026-12-03T14:55:23.957-07:00  INFO 19752 --- [lcg] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+  <testcase name="gameDetailPageLoadsForASeededGame" classname="com.tylerandrews.lcg.controller.PageControllerTest" time="0.009">
+    <system-out><![CDATA[2026-12-03T15:02:04.050-07:00  INFO 27088 --- [lcg] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-03T15:02:04.050-07:00  INFO 27088 --- [lcg] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-03T15:02:04.051-07:00  INFO 27088 --- [lcg] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
 ]]></system-out>
   </testcase>
-  <testcase name="commentsSupportRepliesModerateBlockedTermsAndCollapseLongThreads" classname="com.tylerandrews.lcg.controller.PageControllerTest" time="0.119">
-    <system-out><![CDATA[2026-12-03T14:55:23.969-07:00  INFO 19752 --- [lcg] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
-2026-12-03T14:55:23.969-07:00  INFO 19752 --- [lcg] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
-2026-12-03T14:55:23.971-07:00  INFO 19752 --- [lcg] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+  <testcase name="commentsSupportRepliesModerateBlockedTermsAndCollapseLongThreads" classname="com.tylerandrews.lcg.controller.PageControllerTest" time="0.089">
+    <system-out><![CDATA[2026-12-03T15:02:04.060-07:00  INFO 27088 --- [lcg] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-03T15:02:04.060-07:00  INFO 27088 --- [lcg] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-03T15:02:04.060-07:00  INFO 27088 --- [lcg] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 0 ms
 ]]></system-out>
   </testcase>
   <testcase name="gameDetailReturns404ForUnknownSlug" classname="com.tylerandrews.lcg.controller.PageControllerTest" time="0.006">
-    <system-out><![CDATA[2026-12-03T14:55:24.091-07:00  INFO 19752 --- [lcg] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
-2026-12-03T14:55:24.091-07:00  INFO 19752 --- [lcg] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
-2026-12-03T14:55:24.091-07:00  INFO 19752 --- [lcg] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 0 ms
+    <system-out><![CDATA[2026-12-03T15:02:04.151-07:00  INFO 27088 --- [lcg] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-03T15:02:04.151-07:00  INFO 27088 --- [lcg] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-03T15:02:04.151-07:00  INFO 27088 --- [lcg] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 0 ms
 ]]></system-out>
   </testcase>
-  <testcase name="catalogAcceptsEmptyFilterValuesFromTheForm" classname="com.tylerandrews.lcg.controller.PageControllerTest" time="0.016">
-    <system-out><![CDATA[2026-12-03T14:55:24.098-07:00  INFO 19752 --- [lcg] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
-2026-12-03T14:55:24.099-07:00  INFO 19752 --- [lcg] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
-2026-12-03T14:55:24.100-07:00  INFO 19752 --- [lcg] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+  <testcase name="catalogAcceptsEmptyFilterValuesFromTheForm" classname="com.tylerandrews.lcg.controller.PageControllerTest" time="0.014">
+    <system-out><![CDATA[2026-12-03T15:02:04.156-07:00  INFO 27088 --- [lcg] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-03T15:02:04.156-07:00  INFO 27088 --- [lcg] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-03T15:02:04.157-07:00  INFO 27088 --- [lcg] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 0 ms
 ]]></system-out>
   </testcase>
-  <testcase name="newsFiltersAndPaginatesInTheDatabase" classname="com.tylerandrews.lcg.controller.PageControllerTest" time="0.031">
-    <system-out><![CDATA[2026-12-03T14:55:24.116-07:00  INFO 19752 --- [lcg] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
-2026-12-03T14:55:24.116-07:00  INFO 19752 --- [lcg] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
-2026-12-03T14:55:24.117-07:00  INFO 19752 --- [lcg] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+  <testcase name="newsFiltersAndPaginatesInTheDatabase" classname="com.tylerandrews.lcg.controller.PageControllerTest" time="0.029">
+    <system-out><![CDATA[2026-12-03T15:02:04.171-07:00  INFO 27088 --- [lcg] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-03T15:02:04.171-07:00  INFO 27088 --- [lcg] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-03T15:02:04.172-07:00  INFO 27088 --- [lcg] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
 ]]></system-out>
   </testcase>
-  <testcase name="catalogKeywordSearchFindsASeededGame" classname="com.tylerandrews.lcg.controller.PageControllerTest" time="0.014">
-    <system-out><![CDATA[2026-12-03T14:55:24.150-07:00  INFO 19752 --- [lcg] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
-2026-12-03T14:55:24.150-07:00  INFO 19752 --- [lcg] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
-2026-12-03T14:55:24.151-07:00  INFO 19752 --- [lcg] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+  <testcase name="catalogKeywordSearchFindsASeededGame" classname="com.tylerandrews.lcg.controller.PageControllerTest" time="0.011">
+    <system-out><![CDATA[2026-12-03T15:02:04.202-07:00  INFO 27088 --- [lcg] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-03T15:02:04.202-07:00  INFO 27088 --- [lcg] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-03T15:02:04.202-07:00  INFO 27088 --- [lcg] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 0 ms
 ]]></system-out>
   </testcase>
 </testsuite>

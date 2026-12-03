@@ -113,7 +113,7 @@ body > main { flex: 1; }
 .contact-art { background: var(--lcg-teal); }
 .contact-art img { display: block; max-height: 19rem; object-fit: cover; }
 .game-card-art, .news-card-art { aspect-ratio: 16 / 9; object-fit: cover; }
-.game-detail-art { width: 100%; max-height: 32rem; object-fit: contain; }
+.game-detail-art { width: 100%; max-height: 32rem; object-fit: cover; }
 .error-page { padding-top: clamp(5rem, 12vw, 9rem); }
 .error-page h1 { color: var(--lcg-accent); }
 footer { background: var(--lcg-surface) !important; }
