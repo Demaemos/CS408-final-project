@@ -7,6 +7,7 @@ import org.springframework.beans.factory.annotation.Value;
 import org.springframework.boot.CommandLineRunner;
 import org.springframework.stereotype.Component;
 
+import java.time.LocalDate;
 import java.util.List;
 
 // Seeds starter data through JPA repositories after the full application
@@ -65,21 +66,74 @@ public class DataSeeder implements CommandLineRunner {
             platform(name);
         }
 
-        seedGame("Untitled Project One", "untitled-project-one", "Coming soon.",
-            Game.ReleaseStatus.ANNOUNCED, "E10+",
-            List.of("Action", "Adventure"), List.of("PC", "PlayStation", "Xbox"));
+        seedGame(
+            "Wired", 
+            "wired", 
+            "2D Pixel Art, Metroidvania, Platformer, Side Scrolling Exploration, Shooter",
+            Game.ReleaseStatus.IN_DEV, 
+            "E10+",
+            List.of("Action", "Adventure", "Platformer", "Puzzle"), 
+            List.of("PC"), 
+            null, 
+            "Explore a 2D pixel art Metroidvania space station as Rivet, " +
+            "a space engineer with a trusty blaster and wrench. Discover why " +
+            "the station has become decrepit, who the dangerous aliens are, " +
+            "the mystery of the Wires, and how these colored cables can perform fantastic, " +
+            "logic-defying feats when plugged into all sorts of weapons, tools, and technology. " +
+            "Will Rivet survive the Socket Space Station, or be consumed by The Infestation?!", 
+            "images/Wired_Box_Art.jpg"
+        );
 
-        seedGame("Untitled Project Two", "untitled-project-two", "Coming soon.",
-            Game.ReleaseStatus.IN_DEV, "E",
-            List.of("Puzzle"), List.of("PC", "Switch"));
+        seedGame(
+            "Tales on the Wind", 
+            "tales-on-the-wind", 
+            "Top-down Isometric, Turn-based Tactical Combat, RPG, Point-and-Click, Post Apocalyptic, Western, Steam Punk, Adventure",
+            Game.ReleaseStatus.IN_DEV, 
+            "T",
+            List.of("Action", "Adventure"), 
+            List.of("PC", "Switch"), 
+            null, 
+            "Discover the lands of Windfell in this top-down isometric, " +
+            "exploration, shooter. Set in the post apocalyptic desert wastelands " +
+            "of the Midwest. Survive the wastes, bandits, monsters, and cults. " +
+            "Create your own path and become a wandering law-man, a brutal bandit " +
+            "king, or even a strategic cult leader. What tales are to be told on the winds in Windfell?!", 
+            "images/Tales_on_the_Wind_Box_Art.jpg"
+        );
 
-        seedGame("Untitled Project Three", "untitled-project-three", "Coming soon.",
-            Game.ReleaseStatus.ANNOUNCED, "T",
-            List.of("Action", "Platformer"), List.of("PC", "Xbox", "Switch"));
+        seedGame(
+            "Magus: The Summoner Wars", 
+            "magus-the-summoner-wars", 
+            "Third-person RPG, magic, Real Time Combat, 3D Exploration, Action, Adventure",
+            Game.ReleaseStatus.IN_DEV, 
+            "M",
+            List.of("Action", "Adventure"), 
+            List.of("PlayStation", "Xbox"), 
+            null, 
+            "In the world of Etha, some people are born with powerful magic that" + 
+            "allows them to summon forth the powers of nature, the elements," + 
+            "magical creatures, light and shadow. But now, the lands of Etha are in" + 
+            "danger as a cult of mages turned warlocks are trying to plunge Etha into" + 
+            "chaos and darkness! Rise up! And become the greatest Magus and fight" + 
+            "back against the evil forces of Marloch and his minions!",
+            "images/Magus_The_Summoner_Wars_Box_Art.jpg"
+        );
 
-        seedGame("Untitled Project Four", "untitled-project-four", "Coming soon.",
-            Game.ReleaseStatus.IN_DEV, "E10+",
-            List.of("Adventure", "Puzzle"), List.of("PC", "PlayStation"));
+        seedGame(
+            "Query", 
+            "query", 
+            "Single Player, RPG, Mystery, Puzzle, Exploration, Story Rich, Kids on Bikes, Retro",
+            Game.ReleaseStatus.ANNOUNCED, 
+            "T",
+            List.of("Action", "Adventure", "Puzzle"), 
+            List.of("PC", "Switch"), 
+            null, 
+            "Strange things are happening in Query, Oregon. Disappearances, false" + 
+            "memories, shady people, and more to be discovered. Jeanne, a girl" + 
+            "somehow granted multiversal powers, and her friends must solve the" + 
+            "mysteries of the town.",
+            "images/Query cover art.png"
+        );
 
         if (teamMemberRepository.count() == 0) {
             TeamMember t1 = new TeamMember();
@@ -152,9 +206,18 @@ public class DataSeeder implements CommandLineRunner {
             .orElseGet(() -> platformRepository.save(new Platform(name)));
     }
 
-    private void seedGame(String title, String slug, String tagline,
-                          Game.ReleaseStatus status, String esrbRating,
-                          List<String> genreNames, List<String> platformNames) {
+    private void seedGame(
+        String title, 
+        String slug, 
+        String tagline,
+        Game.ReleaseStatus status, 
+        String esrbRating,
+        List<String> genreNames, 
+        List<String> platformNames,
+        LocalDate releaseDate, 
+        String description,
+        String imageURL
+    ) {
         if (gameRepository.existsBySlug(slug)) {
             return;
         }
@@ -162,9 +225,12 @@ public class DataSeeder implements CommandLineRunner {
         game.setTitle(title);
         game.setSlug(slug);
         game.setTagline(tagline);
-        game.setDescription(PLACEHOLDER_DESCRIPTION);
+        game.setDescription(description);
         game.setReleaseStatus(status);
         game.setEsrbRating(esrbRating);
+        if (releaseDate != null) {
+            game.setReleaseDate(releaseDate);
+        }
         game.setCoverImage("/images/game-world.svg");
         for (String name : genreNames) {
             game.getGenres().add(genre(name));

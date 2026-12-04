@@ -35,10 +35,6 @@ import org.springframework.web.bind.annotation.RequestParam;
 import org.springframework.web.server.ResponseStatusException;
 import org.springframework.web.servlet.mvc.support.RedirectAttributes;
 
-import java.util.Arrays;
-import java.util.Objects;
-import java.util.stream.Collectors;
-
 @Controller
 public class AdminController {
 
@@ -50,6 +46,7 @@ public class AdminController {
     private final JobPostingRepository jobPostingRepository;
     private final JobApplicationService jobApplicationService;
     private final JobApplicationRepository jobApplicationRepository;
+    private final SupportTicketService supportTicketService;
 
     public AdminController(GameService gameService,
                           GameRepository gameRepository,
@@ -58,7 +55,8 @@ public class AdminController {
                           JobPostingService jobPostingService,
                           JobPostingRepository jobPostingRepository,
                           JobApplicationService jobApplicationService,
-                          JobApplicationRepository jobApplicationRepository) {
+                          JobApplicationRepository jobApplicationRepository,
+                          SupportTicketService supportTicketService) {
         this.gameService = gameService;
         this.gameRepository = gameRepository;
         this.newsPostService = newsPostService;
@@ -67,6 +65,7 @@ public class AdminController {
         this.jobPostingRepository = jobPostingRepository;
         this.jobApplicationService = jobApplicationService;
         this.jobApplicationRepository = jobApplicationRepository;
+        this.supportTicketService = supportTicketService;
     }
 
     @GetMapping("/admin")
@@ -78,8 +77,18 @@ public class AdminController {
                             Model model) {
         model.addAttribute("games", gameService.allGames());
         model.addAttribute("posts", newsPostService.latest(5));
-        model.addAttribute("jobs", jobPostingService.allJobs());
+        var jobs = jobPostingService.allJobs();
+        model.addAttribute("jobs", jobs);
+        model.addAttribute("applicationCounts", jobs.stream().collect(Collectors.toMap(
+            JobPosting::getId, jobApplicationService::countByJob)));
         model.addAttribute("applications", jobApplicationService.findAll());
+        model.addAttribute("ticketPage", supportTicketService.search(
+            ticketStatus, ticketEmail, ticketFrom, ticketThrough, ticketPage));
+        model.addAttribute("ticketStatuses", SupportTicket.Status.values());
+        model.addAttribute("selectedTicketStatus", ticketStatus);
+        model.addAttribute("ticketEmail", ticketEmail);
+        model.addAttribute("ticketFrom", ticketFrom);
+        model.addAttribute("ticketThrough", ticketThrough);
         return "admin/dashboard";
     }
 
@@ -182,6 +191,19 @@ public class AdminController {
         } catch (IllegalArgumentException ex) {
             redirect.addFlashAttribute("message", "Invalid status value.");
         }
+        return "redirect:/admin";
+    }
+
+    @PostMapping("/admin/applications/{id}/delete")
+    public String deleteApplication(@PathVariable Long id, RedirectAttributes redirect) {
+        JobApplication application = jobApplicationService.findById(id)
+            .orElseThrow(() -> new ResponseStatusException(HttpStatus.NOT_FOUND, "Application not found"));
+        if (application.getStatus() != JobApplication.Status.REJECTED) {
+            redirect.addFlashAttribute("message", "Only rejected applications can be removed.");
+            return "redirect:/admin";
+        }
+        jobApplicationService.withdraw(application);
+        redirect.addFlashAttribute("message", "Rejected application removed.");
         return "redirect:/admin";
     }
 

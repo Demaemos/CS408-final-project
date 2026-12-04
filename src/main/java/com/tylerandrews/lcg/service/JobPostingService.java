@@ -37,7 +37,9 @@ public class JobPostingService {
         return jobPostingRepository.save(jobPosting);
     }
 
+    @Transactional
     public void delete(JobPosting jobPosting) {
+        jobApplicationRepository.deleteByJob(jobPosting);
         jobPostingRepository.delete(jobPosting);
     }
 

@@ -22,11 +22,11 @@ class GameRepositoryTest {
 
     @Test
     void findBySlugReturnsTheMatchingGame() {
-        assertThat(gameRepository.findBySlug("untitled-project-one"))
+        assertThat(gameRepository.findBySlug("wired"))
             .isPresent()
             .get()
             .extracting(Game::getTitle)
-            .isEqualTo("Untitled Project One");
+            .isEqualTo("Wired");
     }
 
     @Test
@@ -36,7 +36,7 @@ class GameRepositoryTest {
 
     @Test
     void existsBySlugReflectsWhatIsStored() {
-        assertThat(gameRepository.existsBySlug("untitled-project-one")).isTrue();
+        assertThat(gameRepository.existsBySlug("wired")).isTrue();
         assertThat(gameRepository.existsBySlug("no-such-game")).isFalse();
     }
 }
