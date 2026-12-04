@@ -50,7 +50,7 @@ The following are recommended settings for a small class project deployment; sel
 | EC2 setting | Value |
 |---|---|
 | AMI | Ubuntu Server 24.04 LTS (64-bit x86) |
-| Instance type | `t3.micro` |
+| Instance type | `t2.micro` |
 | Root disk | 8 GiB, `gp3` |
 | Security group | Inbound TCP 22 from **My IP** and TCP 80 from `0.0.0.0/0`; do not open port 8080 |
 | Key pair | Create/download a new RSA `.pem` key pair and keep it private |
