@@ -44,7 +44,7 @@
         <div th:if="${#lists.isEmpty(jobs)}" class="alert alert-info">No jobs yet.</div>
         <div class="table-responsive" th:unless="${#lists.isEmpty(jobs)}">
             <table class="table align-middle">
-                <thead><tr><th>Title</th><th>Department</th><th>Status</th><th>Applications</th><th>Actions</th></tr></thead>
+                <thead><tr><th>Title</th><th>Department</th><th>Status</th><th>Actions</th></tr></thead>
                 <tbody>
                 <tr th:each="job : ${jobs}">
                     <td th:text="${job.title}">Gameplay Engineer</td>
@@ -52,12 +52,10 @@
                     <td>
                         <span class="badge" th:text="${job.open ? 'Open' : 'Closed'}" th:classappend="${job.open ? 'bg-success' : 'bg-secondary'}">Open</span>
                     </td>
-                    <td th:text="${applicationCounts[job.id]}">0</td>
                     <td class="d-flex gap-2">
                         <a class="btn btn-sm btn-outline-primary" th:href="@{/admin/jobs/{id}/edit(id=${job.id})}">Edit</a>
                         <form method="post" th:action="@{/admin/jobs/{id}/delete(id=${job.id})}"
-                              onsubmit="return confirm(this.dataset.confirmMessage);"
-                              th:attr="data-confirm-message=${applicationCounts[job.id] > 0 ? 'This job has ' + applicationCounts[job.id] + ' application(s). Deleting it will also permanently remove the associated applicant records. Continue?' : 'Delete this job posting?'}">
+                              onsubmit="return confirm('Delete this job posting?');">
                             <button type="submit" class="btn btn-sm btn-outline-danger">Delete</button>
                         </form>
                     </td>
@@ -72,12 +70,11 @@
         <div th:if="${#lists.isEmpty(applications)}" class="alert alert-info">No applications yet.</div>
         <div class="table-responsive" th:unless="${#lists.isEmpty(applications)}">
             <table class="table align-middle">
-                <thead><tr><th>Applicant</th><th>Job posting</th><th>Email</th><th>Status</th><th>Reference</th><th>Actions</th></tr></thead>
+                <thead><tr><th>Applicant</th><th>Role</th><th>Status</th><th>Reference</th><th>Actions</th></tr></thead>
                 <tbody>
                 <tr th:each="jobApplication : ${applications}">
                     <td th:text="${jobApplication.applicantName}">Applicant</td>
                     <td th:text="${jobApplication.job.title}">Role</td>
-                    <td th:text="${jobApplication.email}">email@example.com</td>
                     <td>
                         <form method="post" th:action="@{/admin/applications/{id}/status(id=${jobApplication.id})}">
                             <select name="status" class="form-select form-select-sm">
@@ -90,103 +87,11 @@
                         </form>
                     </td>
                     <td><code th:text="${jobApplication.referenceCode}">LCG-123</code></td>
-                    <td>
-                        <form method="post"
-                              th:if="${jobApplication.status.name() == 'REJECTED'}"
-                              th:action="@{/admin/applications/{id}/delete(id=${jobApplication.id})}"
-                              onsubmit="return confirm('Remove this rejected application?');">
-                            <button type="submit" class="btn btn-sm btn-outline-danger">Remove</button>
-                        </form>
-                    </td>
+                    <td th:text="${jobApplication.email}">email@example.com</td>
                 </tr>
                 </tbody>
             </table>
         </div>
-    </section>
-
-    <section aria-labelledby="tickets-heading" class="mb-5">
-        <div class="d-flex flex-column flex-lg-row justify-content-between align-items-lg-end gap-3 mb-3">
-            <div>
-                <h2 id="tickets-heading" class="h4 mb-0">Support Tickets</h2>
-                <p class="text-muted small mb-0">Filter by status, email, or submission date.</p>
-            </div>
-            <form method="get" action="/admin" class="row g-2 align-items-end">
-                <div class="col-sm-6 col-lg-auto">
-                    <label class="form-label small" for="ticket-status">Status</label>
-                    <select class="form-select form-select-sm" id="ticket-status" name="ticketStatus">
-                        <option value="">All statuses</option>
-                        <option th:each="status : ${ticketStatuses}" th:value="${status}" th:text="${status}"
-                                th:selected="${status == selectedTicketStatus}">Open</option>
-                    </select>
-                </div>
-                <div class="col-sm-6 col-lg-auto">
-                    <label class="form-label small" for="ticket-email">Email</label>
-                    <input class="form-control form-control-sm" id="ticket-email" name="ticketEmail"
-                           type="search" th:value="${ticketEmail}" placeholder="Search email">
-                </div>
-                <div class="col-sm-6 col-lg-auto">
-                    <label class="form-label small" for="ticket-from">From</label>
-                    <input class="form-control form-control-sm" id="ticket-from" name="ticketFrom" type="date"
-                           th:value="${ticketFrom}">
-                </div>
-                <div class="col-sm-6 col-lg-auto">
-                    <label class="form-label small" for="ticket-through">Through</label>
-                    <input class="form-control form-control-sm" id="ticket-through" name="ticketThrough" type="date"
-                           th:value="${ticketThrough}">
-                </div>
-                <div class="col-auto">
-                    <button class="btn btn-sm btn-primary" type="submit">Search</button>
-                </div>
-            </form>
-        </div>
-        <div th:if="${ticketPage.empty}" class="alert alert-info">No support tickets match those filters.</div>
-        <div class="table-responsive" th:unless="${ticketPage.empty}">
-            <table class="table align-middle">
-                <thead><tr><th>Request</th><th>Contact</th><th>Game</th><th>Submitted</th><th>Status &amp; notes</th><th>Actions</th></tr></thead>
-                <tbody>
-                <tr th:each="ticket : ${ticketPage.content}">
-                    <td>
-                        <strong th:text="${ticket.topic}">Topic</strong>
-                        <p class="small text-muted mb-0 ticket-message" th:text="${ticket.message}">Message</p>
-                    </td>
-                    <td><span th:text="${ticket.name}">Name</span><br><span class="small" th:text="${ticket.email}">email</span></td>
-                    <td th:text="${ticket.game != null ? ticket.game.title : '—'}">Game</td>
-                    <td class="text-nowrap" th:text="${#temporals.format(ticket.createdAt, 'yyyy-MM-dd HH:mm')}">Date</td>
-                    <td>
-                        <form method="post" th:action="@{/admin/tickets/{id}(id=${ticket.id})}">
-                            <label class="visually-hidden" th:for="'ticket-status-' + ${ticket.id}">Ticket status</label>
-                            <select class="form-select form-select-sm mb-2" name="status"
-                                    th:id="'ticket-status-' + ${ticket.id}">
-                                <option th:each="status : ${ticketStatuses}" th:value="${status}" th:text="${status}"
-                                        th:selected="${status == ticket.status}">Open</option>
-                            </select>
-                            <label class="visually-hidden" th:for="'ticket-note-' + ${ticket.id}">Admin note</label>
-                            <textarea class="form-control form-control-sm" rows="2" name="adminNote"
-                                      th:id="'ticket-note-' + ${ticket.id}" maxlength="2000"
-                                      placeholder="Internal note" th:text="${ticket.adminNote}"></textarea>
-                            <button type="submit" class="btn btn-sm btn-primary mt-2">Save</button>
-                        </form>
-                    </td>
-                    <td>
-                        <form method="post" th:action="@{/admin/tickets/{id}/delete(id=${ticket.id})}"
-                              onsubmit="return confirm('Permanently delete this ticket?');">
-                            <button type="submit" class="btn btn-sm btn-outline-danger">Delete</button>
-                        </form>
-                    </td>
-                </tr>
-                </tbody>
-            </table>
-        </div>
-        <nav th:if="${ticketPage.totalPages > 1}" aria-label="Ticket pages">
-            <ul class="pagination pagination-sm">
-                <li class="page-item" th:classappend="${ticketPage.first ? 'disabled' : ''}">
-                    <a class="page-link" th:href="@{/admin(ticketPage=${ticketPage.number - 1}, ticketStatus=${selectedTicketStatus}, ticketEmail=${ticketEmail}, ticketFrom=${ticketFrom}, ticketThrough=${ticketThrough})}">Previous</a>
-                </li>
-                <li class="page-item" th:classappend="${ticketPage.last ? 'disabled' : ''}">
-                    <a class="page-link" th:href="@{/admin(ticketPage=${ticketPage.number + 1}, ticketStatus=${selectedTicketStatus}, ticketEmail=${ticketEmail}, ticketFrom=${ticketFrom}, ticketThrough=${ticketThrough})}">Next</a>
-                </li>
-            </ul>
-        </nav>
     </section>
 
     <section aria-labelledby="news-heading">
