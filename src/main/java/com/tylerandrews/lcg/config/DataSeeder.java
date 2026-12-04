@@ -231,7 +231,7 @@ public class DataSeeder implements CommandLineRunner {
         if (releaseDate != null) {
             game.setReleaseDate(releaseDate);
         }
-        game.setCoverImage("/images/game-world.svg");
+        game.setCoverImage(imageURL);
         for (String name : genreNames) {
             game.getGenres().add(genre(name));
         }
