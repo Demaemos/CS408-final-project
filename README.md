@@ -53,6 +53,7 @@ The following are recommended settings for a small class project deployment; sel
 | Instance type | `t2.micro` |
 | Root disk | 8 GiB, `gp3` |
 | Security group | Inbound TCP 22 from **My IP** and TCP 80 from `0.0.0.0/0`; do not open port 8080 |
+| Allow HTTP traffic from the internet | set as True |
 | Key pair | Create/download a new RSA `.pem` key pair and keep it private |
 
 Create and launch the EC2 instance with these settings. Note its public IPv4 address. Connect from your computer (replace the placeholders):
@@ -97,7 +98,6 @@ The initial deploy starts the app and seeds the `admin` account using `LCG_ADMIN
 ### Verify deployment and reboot
 
 From your local repository, run the smoke test against the public HTTP address:
-
 ```bash
 ./smoke-test.sh http://<PUBLIC-IP>
 ```
