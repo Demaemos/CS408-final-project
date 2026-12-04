@@ -87,14 +87,14 @@ class PageControllerTest {
                 .param("name", "Taylor Player")
                 .param("email", "TAYLOR@example.com")
                 .param("topic", "Game support")
-                .param("gameId", gameRepository.findBySlug("untitled-project-one").orElseThrow().getId().toString())
+                .param("gameId", gameRepository.findBySlug("wired").orElseThrow().getId().toString())
                 .param("message", "I need help with a game."))
             .andExpect(status().is3xxRedirection())
             .andExpect(redirectedUrl("/contact"));
 
         SupportTicket ticket = supportTicketRepository.findAll().get(0);
         assertThat(ticket.getEmail()).isEqualTo("taylor@example.com");
-        assertThat(ticket.getGame().getSlug()).isEqualTo("untitled-project-one");
+        assertThat(ticket.getGame().getSlug()).isEqualTo("wired");
 
         User admin = userService.createAdmin("ticketadmin", "ticketadmin@example.com", "admin-password");
         mockMvc.perform(post("/admin/tickets/" + ticket.getId())
@@ -126,12 +126,12 @@ class PageControllerTest {
     @Test
     void communityShowsPersistedCommentsAndFiltersByGame() throws Exception {
         User user = userService.register("communityplayer", "community@example.com", "Password12!");
-        mockMvc.perform(post("/games/untitled-project-one/comments")
+        mockMvc.perform(post("/games/wired/comments")
                 .session(sessionFor(user))
                 .param("body", "Hello from the community"))
             .andExpect(status().is3xxRedirection());
 
-        Game game = gameRepository.findBySlug("untitled-project-one").orElseThrow();
+        Game game = gameRepository.findBySlug("wired").orElseThrow();
         mockMvc.perform(get("/community").param("game", game.getId().toString()))
             .andExpect(status().isOk())
             .andExpect(view().name("community"))
@@ -164,7 +164,7 @@ class PageControllerTest {
 
     @Test
     void catalogKeywordSearchFindsASeededGame() throws Exception {
-        MvcResult result = mockMvc.perform(get("/games").param("keyword", "project one"))
+        MvcResult result = mockMvc.perform(get("/games").param("keyword", "wired"))
             .andExpect(status().isOk())
             .andReturn();
 
@@ -198,7 +198,7 @@ class PageControllerTest {
 
     @Test
     void gameDetailPageLoadsForASeededGame() throws Exception {
-        mockMvc.perform(get("/games/untitled-project-one"))
+        mockMvc.perform(get("/games/wired"))
             .andExpect(status().isOk())
             .andExpect(view().name("game-detail"))
             .andExpect(model().attributeExists("game"));
@@ -352,13 +352,13 @@ class PageControllerTest {
         User user = userService.register("commenter", "commenter@example.com", "Password12!");
         MockHttpSession session = sessionFor(user);
 
-        mockMvc.perform(post("/games/untitled-project-one/comments")
+        mockMvc.perform(post("/games/wired/comments")
                 .session(session)
                 .param("body", "This game looks great!"))
             .andExpect(status().is3xxRedirection())
-            .andExpect(redirectedUrl("/games/untitled-project-one"));
+            .andExpect(redirectedUrl("/games/wired"));
 
-        Game game = gameRepository.findBySlug("untitled-project-one").orElseThrow();
+        Game game = gameRepository.findBySlug("wired").orElseThrow();
         assertThat(commentRepository.findByGameOrderByCreatedAtAsc(game)).hasSize(1);
     }
 
@@ -366,9 +366,9 @@ class PageControllerTest {
     void commentsAndApplicationsRemainAvailableAfterLogout() throws Exception {
         User user = userService.register("persistentuser", "persistent@example.com", "Password12!");
         MockHttpSession session = sessionFor(user);
-        Game game = gameRepository.findBySlug("untitled-project-one").orElseThrow();
+        Game game = gameRepository.findBySlug("wired").orElseThrow();
 
-        mockMvc.perform(post("/games/untitled-project-one/comments")
+        mockMvc.perform(post("/games/wired/comments")
                 .session(session)
                 .param("body", "A comment that should remain visible"))
             .andExpect(status().is3xxRedirection());
@@ -392,13 +392,13 @@ class PageControllerTest {
             .extracting(com.tylerandrews.lcg.model.JobApplication::getApplicantName)
             .contains("Persistent Applicant");
 
-        mockMvc.perform(post("/games/untitled-project-one/comments")
+        mockMvc.perform(post("/games/wired/comments")
                 .param("body", "A guest cannot post this"))
             .andExpect(status().is3xxRedirection())
             .andExpect(redirectedUrl("/account"));
         assertThat(commentRepository.findByGameOrderByCreatedAtAsc(game)).hasSize(1);
 
-        mockMvc.perform(get("/games/untitled-project-one"))
+        mockMvc.perform(get("/games/wired"))
             .andExpect(status().isOk())
             .andExpect(org.springframework.test.web.servlet.result.MockMvcResultMatchers.content()
                 .string(org.hamcrest.Matchers.containsString("A comment that should remain visible")))
@@ -415,27 +415,27 @@ class PageControllerTest {
         User user = userService.register("threadcommenter", "threadcommenter@example.com", "Password12!");
         MockHttpSession session = sessionFor(user);
 
-        mockMvc.perform(post("/games/untitled-project-one/comments")
+        mockMvc.perform(post("/games/wired/comments")
                 .session(session)
                 .param("body", "A top-level comment"))
             .andExpect(status().is3xxRedirection());
 
-        Game game = gameRepository.findBySlug("untitled-project-one").orElseThrow();
+        Game game = gameRepository.findBySlug("wired").orElseThrow();
         var root = commentRepository.findByGameOrderByCreatedAtAsc(game).get(0);
         for (int i = 0; i < 5; i++) {
-            mockMvc.perform(post("/games/untitled-project-one/comments/" + root.getId() + "/replies")
+            mockMvc.perform(post("/games/wired/comments/" + root.getId() + "/replies")
                     .session(session)
                     .param("body", "Reply " + i))
                 .andExpect(status().is3xxRedirection());
         }
 
-        mockMvc.perform(post("/games/untitled-project-one/comments")
+        mockMvc.perform(post("/games/wired/comments")
                 .session(session)
                 .param("body", "This contains FUCK! language"))
             .andExpect(status().is3xxRedirection());
 
         assertThat(commentRepository.findByGameOrderByCreatedAtAsc(game)).hasSize(6);
-        mockMvc.perform(get("/games/untitled-project-one"))
+        mockMvc.perform(get("/games/wired"))
             .andExpect(status().isOk())
             .andExpect(org.springframework.test.web.servlet.result.MockMvcResultMatchers.content()
                 .string(org.hamcrest.Matchers.containsString("Show")))
@@ -449,7 +449,7 @@ class PageControllerTest {
     void adminsCanDeleteCommentsButCannotEditThem() throws Exception {
         User author = userService.register("commentauthor", "commentauthor@example.com", "Password12!");
         User admin = userService.createAdmin("commentadmin", "commentadmin@example.com", "admin-password");
-        Game game = gameRepository.findBySlug("untitled-project-one").orElseThrow();
+        Game game = gameRepository.findBySlug("wired").orElseThrow();
         var comment = new com.tylerandrews.lcg.model.Comment();
         comment.setUser(author);
         comment.setGame(game);
@@ -462,12 +462,12 @@ class PageControllerTest {
         reply.setBody("A reply");
         reply = commentRepository.save(reply);
 
-        mockMvc.perform(post("/games/untitled-project-one/comments/" + comment.getId() + "/edit")
+        mockMvc.perform(post("/games/wired/comments/" + comment.getId() + "/edit")
                 .session(sessionFor(admin))
                 .param("body", "Admin changed this"))
             .andExpect(status().isForbidden());
 
-        mockMvc.perform(post("/games/untitled-project-one/comments/" + comment.getId() + "/delete")
+        mockMvc.perform(post("/games/wired/comments/" + comment.getId() + "/delete")
                 .session(sessionFor(admin)))
             .andExpect(status().is3xxRedirection());
         assertThat(commentRepository.findById(comment.getId())).isEmpty();
