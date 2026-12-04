@@ -13,7 +13,7 @@ Loose Cannon Games is a Spring Boot 4 website built with Java 21, Thymeleaf, and
 Clone the repository and start the application from its root:
 
 ```bash
-git clone <REPOSITORY-URL>
+git clone https://github.com/Demaemos/CS408-final-project.git
 cd CS408-final-project
 ./start.sh
 ```

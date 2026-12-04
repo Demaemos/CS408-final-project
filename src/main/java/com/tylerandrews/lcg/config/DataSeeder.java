@@ -81,7 +81,7 @@ public class DataSeeder implements CommandLineRunner {
             "the mystery of the Wires, and how these colored cables can perform fantastic, " +
             "logic-defying feats when plugged into all sorts of weapons, tools, and technology. " +
             "Will Rivet survive the Socket Space Station, or be consumed by The Infestation?!", 
-            "images/Wired_Box_Art.jpg"
+            "/images/Wired_Box_Art.jpg"
         );
 
         seedGame(
@@ -98,7 +98,7 @@ public class DataSeeder implements CommandLineRunner {
             "of the Midwest. Survive the wastes, bandits, monsters, and cults. " +
             "Create your own path and become a wandering law-man, a brutal bandit " +
             "king, or even a strategic cult leader. What tales are to be told on the winds in Windfell?!", 
-            "images/Tales_on_the_Wind_Box_Art.jpg"
+            "/images/Tales_on_the_Wind_Box_Art.jpg"
         );
 
         seedGame(
@@ -116,7 +116,7 @@ public class DataSeeder implements CommandLineRunner {
             "danger as a cult of mages turned warlocks are trying to plunge Etha into" + 
             "chaos and darkness! Rise up! And become the greatest Magus and fight" + 
             "back against the evil forces of Marloch and his minions!",
-            "images/Magus_The_Summoner_Wars_Box_Art.jpg"
+            "/images/Magus_The_Summoner_Wars_Box_Art.jpg"
         );
 
         seedGame(
@@ -132,7 +132,7 @@ public class DataSeeder implements CommandLineRunner {
             "memories, shady people, and more to be discovered. Jeanne, a girl" + 
             "somehow granted multiversal powers, and her friends must solve the" + 
             "mysteries of the town.",
-            "images/Query cover art.png"
+            "/images/Query.png"
         );
 
         if (teamMemberRepository.count() == 0) {
