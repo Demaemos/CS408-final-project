@@ -1,14 +1,26 @@
 package com.tylerandrews.lcg.config;
 
-import com.tylerandrews.lcg.model.*;
-import com.tylerandrews.lcg.repository.*;
-import com.tylerandrews.lcg.service.UserService;
+import java.time.LocalDate;
+import java.util.List;
+import java.util.Optional;
+
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.boot.CommandLineRunner;
 import org.springframework.stereotype.Component;
 
-import java.time.LocalDate;
-import java.util.List;
+import com.tylerandrews.lcg.model.Game;
+import com.tylerandrews.lcg.model.Genre;
+import com.tylerandrews.lcg.model.JobPosting;
+import com.tylerandrews.lcg.model.NewsPost;
+import com.tylerandrews.lcg.model.Platform;
+import com.tylerandrews.lcg.model.TeamMember;
+import com.tylerandrews.lcg.repository.GameRepository;
+import com.tylerandrews.lcg.repository.GenreRepository;
+import com.tylerandrews.lcg.repository.JobPostingRepository;
+import com.tylerandrews.lcg.repository.NewsPostRepository;
+import com.tylerandrews.lcg.repository.PlatformRepository;
+import com.tylerandrews.lcg.repository.TeamMemberRepository;
+import com.tylerandrews.lcg.service.UserService;
 
 // Seeds starter data through JPA repositories after the full application
 // context (and schema) exists. Safe to run repeatedly: every insert checks
@@ -75,12 +87,12 @@ public class DataSeeder implements CommandLineRunner {
             List.of("Action", "Adventure", "Platformer", "Puzzle"), 
             List.of("PC"), 
             null, 
-            "Explore a 2D pixel art Metroidvania space station as Rivet, " +
-            "a space engineer with a trusty blaster and wrench. Discover why " +
-            "the station has become decrepit, who the dangerous aliens are, " +
-            "the mystery of the Wires, and how these colored cables can perform fantastic, " +
-            "logic-defying feats when plugged into all sorts of weapons, tools, and technology. " +
-            "Will Rivet survive the Socket Space Station, or be consumed by The Infestation?!", 
+            "Explore a 2D pixel art Metroidvania space station as Rivet," +
+            " a space engineer with a trusty blaster and wrench. Discover why" +
+            " the station has become decrepit, who the dangerous aliens are," +
+            " the mystery of the Wires, and how these colored cables can perform fantastic," +
+            " logic-defying feats when plugged into all sorts of weapons, tools, and technology." +
+            " Will Rivet survive the Socket Space Station, or be consumed by The Infestation?!", 
             "/images/Wired_Box_Art.jpg"
         );
 
@@ -93,12 +105,12 @@ public class DataSeeder implements CommandLineRunner {
             List.of("Action", "Adventure"), 
             List.of("PC", "Switch"), 
             null, 
-            "Discover the lands of Windfell in this top-down isometric, " +
-            "exploration, shooter. Set in the post apocalyptic desert wastelands " +
-            "of the Midwest. Survive the wastes, bandits, monsters, and cults. " +
-            "Create your own path and become a wandering law-man, a brutal bandit " +
-            "king, or even a strategic cult leader. What tales are to be told on the winds in Windfell?!", 
-            "/images/Tales_on_the_Wind_Box_Art.jpg"
+            "Discover the lands of Windfell in this top-down isometric," +
+            " exploration, shooter. Set in the post apocalyptic desert wastelands" +
+            " of the Midwest. Survive the wastes, bandits, monsters, and cults." +
+            " Create your own path and become a wandering law-man, a brutal bandit" +
+            " king, or even a strategic cult leader. What tales are to be told on the winds in Windfell?!", 
+            "/images/Tales_On_The_Wind_Box_Art.jpg"
         );
 
         seedGame(
@@ -111,11 +123,11 @@ public class DataSeeder implements CommandLineRunner {
             List.of("PlayStation", "Xbox"), 
             null, 
             "In the world of Etha, some people are born with powerful magic that" + 
-            "allows them to summon forth the powers of nature, the elements," + 
-            "magical creatures, light and shadow. But now, the lands of Etha are in" + 
-            "danger as a cult of mages turned warlocks are trying to plunge Etha into" + 
-            "chaos and darkness! Rise up! And become the greatest Magus and fight" + 
-            "back against the evil forces of Marloch and his minions!",
+            " allows them to summon forth the powers of nature, the elements," + 
+            " magical creatures, light and shadow. But now, the lands of Etha are in" + 
+            " danger as a cult of mages turned warlocks are trying to plunge Etha into" + 
+            " chaos and darkness! Rise up! And become the greatest Magus and fight" + 
+            " back against the evil forces of Marloch and his minions!",
             "/images/Magus_The_Summoner_Wars_Box_Art.jpg"
         );
 
@@ -129,9 +141,9 @@ public class DataSeeder implements CommandLineRunner {
             List.of("PC", "Switch"), 
             null, 
             "Strange things are happening in Query, Oregon. Disappearances, false" + 
-            "memories, shady people, and more to be discovered. Jeanne, a girl" + 
-            "somehow granted multiversal powers, and her friends must solve the" + 
-            "mysteries of the town.",
+            " memories, shady people, and more to be discovered. Jeanne, a girl" + 
+            " somehow granted multiversal powers, and her friends must solve the" + 
+            " mysteries of the town.",
             "/images/Query.png"
         );
 
@@ -218,7 +230,16 @@ public class DataSeeder implements CommandLineRunner {
         String description,
         String imageURL
     ) {
-        if (gameRepository.existsBySlug(slug)) {
+        // Look the game up instead of just skipping it
+        Optional<Game> existing = gameRepository.findBySlug(slug);
+        if (existing.isPresent()) {
+            Game g = existing.get();
+            String current = g.getCoverImage();
+            // Replace only blank or placeholder art, so images set later through the admin page survive
+            if (current == null || current.isBlank() || current.endsWith("game-world.svg")) {
+                g.setCoverImage(imageURL);
+                gameRepository.save(g);
+            }
             return;
         }
         Game game = new Game();
