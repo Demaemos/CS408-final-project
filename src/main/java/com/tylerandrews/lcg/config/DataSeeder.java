@@ -124,7 +124,7 @@ public class DataSeeder implements CommandLineRunner {
             null, 
             "In the world of Etha, some people are born with powerful magic that" + 
             " allows them to summon forth the powers of nature, the elements," + 
-            " magical creatures, light and shadow. But now, the lands of Etha are in" + 
+            " magical creatures, light and shadow. But now, the lands of Etha are in " + 
             " danger as a cult of mages turned warlocks are trying to plunge Etha into" + 
             " chaos and darkness! Rise up! And become the greatest Magus and fight" + 
             " back against the evil forces of Marloch and his minions!",
@@ -142,7 +142,7 @@ public class DataSeeder implements CommandLineRunner {
             null, 
             "Strange things are happening in Query, Oregon. Disappearances, false" + 
             " memories, shady people, and more to be discovered. Jeanne, a girl" + 
-            " somehow granted multiversal powers, and her friends must solve the" + 
+            " somehow granted multiversal powers, and her friends must solve the " + 
             " mysteries of the town.",
             "/images/Query.png"
         );
