@@ -9,6 +9,18 @@ APP_DIR="/opt/${APP_NAME}"
 SERVICE_SRC="$(dirname "${BASH_SOURCE[0]}")/LCG.service"
 SERVICE_DEST="/etc/systemd/system/LCG.service"
 ENV_DIR="/etc/${APP_NAME}"
+
+# swap space, because a t2.micro has only 1 GB of RAM and MySQL gets OOM-killed without it
+echo "==> Ensuring swap space..."
+if ! swapon --show | grep -q '/swapfile'; then
+  if [ ! -f /swapfile ]; then
+    fallocate -l 2G /swapfile
+    chmod 600 /swapfile
+    mkswap /swapfile
+  fi
+  swapon /swapfile
+fi
+grep -q '^/swapfile ' /etc/fstab || echo '/swapfile none swap sw 0 0' >> /etc/fstab
  
 echo "==> Updating packages..."
 apt-get update -y
@@ -16,6 +28,15 @@ apt-get upgrade -y
  
 echo "==> Installing Java 21, nginx, git, and MySQL..."
 apt-get install -y openjdk-21-jdk nginx git curl mysql-server openssl
+
+echo "==> Applying low-memory MySQL settings..."
+cat > /etc/mysql/mysql.conf.d/zz-lowmem.cnf <<'EOF'
+[mysqld]
+performance_schema = OFF
+innodb_buffer_pool_size = 64M
+max_connections = 30
+EOF
+systemctl restart mysql
  
 echo "==> Creating app directory ${APP_DIR}..."
 mkdir -p "${APP_DIR}"
@@ -89,4 +110,3 @@ echo "==> Server setup complete."
 echo "    App directory: ${APP_DIR}"
 echo "    Service:       systemctl status LCG"
 echo "    Logs:          journalctl -u LCG -f"
- 
