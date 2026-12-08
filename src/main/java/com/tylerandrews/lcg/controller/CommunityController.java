@@ -10,6 +10,10 @@ import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RequestParam;
 import org.springframework.web.server.ResponseStatusException;
 
+// LAYER: back end | controller | Loads and filters community comments.
+/**
+ * Handles HTTP requests and prepares the CommunityController page or workflow.
+ */
 @Controller
 public class CommunityController {
 

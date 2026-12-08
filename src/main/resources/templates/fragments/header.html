@@ -1,4 +1,5 @@
 <!DOCTYPE html>
+<!--/* LAYER: front end | template | Provides shared page head and navigation fragments. */-->
 <html xmlns:th="http://www.thymeleaf.org">
 <head th:fragment="head(title)">
     <meta charset="UTF-8">
@@ -10,7 +11,15 @@
 <body>
 <nav th:fragment="navbar" class="navbar navbar-expand-lg navbar-dark bg-dark">
     <div class="container">
-        <a class="navbar-brand fw-bold" href="/">Loose Cannon Games</a>
+        <a class="navbar-brand fw-bold d-flex align-items-center"
+            href="/"
+            aria-label="Loose Cannon Games home">
+            <img src="/images/LCG_Logo.png"
+                alt=""
+                aria-hidden="true"
+                class="navbar-logo">
+            <span>Loose Cannon Games</span>
+        </a>
         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
             <span class="navbar-toggler-icon"></span>
         </button>

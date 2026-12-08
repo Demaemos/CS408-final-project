@@ -11,6 +11,10 @@ import org.springframework.data.jpa.repository.JpaRepository;
 
 import java.util.List;
 
+// LAYER: back end | repository | Provides database access to comments.
+/**
+ * Provides persistence operations for CommentRepository records.
+ */
 public interface CommentRepository extends JpaRepository<Comment, Long> {
     List<Comment> findByGameOrderByCreatedAtAsc(Game game);
     List<Comment> findByNewsPostOrderByCreatedAtAsc(NewsPost newsPost);

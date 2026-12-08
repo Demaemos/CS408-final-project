@@ -17,6 +17,7 @@ import static org.assertj.core.api.Assertions.assertThat;
 
 // Each test saves its own uniquely named games, so the assertions don't
 // depend on the seeded data. @Transactional rolls everything back afterward.
+// LAYER: back end | test | Tests game search filters and combined results.
 @SpringBootTest
 @Transactional
 class GameServiceTest {

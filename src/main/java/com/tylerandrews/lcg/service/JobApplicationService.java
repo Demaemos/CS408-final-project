@@ -11,6 +11,10 @@ import java.util.List;
 import java.util.Optional;
 import java.util.Random;
 
+// LAYER: back end | service | Submits, looks up, updates, and withdraws job applications.
+/**
+ * Contains the application logic used to manage JobApplicationService behavior.
+ */
 @Service
 public class JobApplicationService {
 

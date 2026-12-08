@@ -14,6 +14,10 @@ import java.util.Locale;
 import java.util.Optional;
 import java.util.Set;
 
+// LAYER: back end | service | Searches news posts and returns article details.
+/**
+ * Contains the application logic used to manage NewsPostService behavior.
+ */
 @Service
 public class NewsPostService {
 

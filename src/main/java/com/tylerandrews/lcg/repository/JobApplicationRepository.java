@@ -9,6 +9,10 @@ import org.springframework.data.repository.query.Param;
 import java.util.List;
 import java.util.Optional;
 
+// LAYER: back end | repository | Provides database access to job applications.
+/**
+ * Provides persistence operations for JobApplicationRepository records.
+ */
 public interface JobApplicationRepository extends JpaRepository<JobApplication, Long> {
 
     List<JobApplication> findByJobOrderBySubmittedAtDesc(JobPosting job);

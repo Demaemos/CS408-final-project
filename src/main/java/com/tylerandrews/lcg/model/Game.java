@@ -7,6 +7,10 @@ import java.util.HashSet;
 import java.util.List;
 import java.util.Set;
  
+// LAYER: back end | model | Stores game details, catalog tags, and discussion links.
+/**
+ * Represents the Game data stored and used by the application.
+ */
 @Entity
 @Table(name = "games")
 public class Game {

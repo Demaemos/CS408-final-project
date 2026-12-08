@@ -9,6 +9,10 @@ import org.springframework.data.repository.query.Param;
 
 import java.util.Optional;
 
+// LAYER: back end | repository | Persists news posts and supports article lookups.
+/**
+ * Provides persistence operations for NewsPostRepository records.
+ */
 public interface NewsPostRepository extends JpaRepository<NewsPost, Long> {
     Page<NewsPost> findAllByOrderByPublishedAtDesc(Pageable pageable);
 

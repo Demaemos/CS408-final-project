@@ -6,6 +6,10 @@ import org.springframework.stereotype.Controller;
 import org.springframework.ui.Model;
 import org.springframework.web.bind.annotation.GetMapping;
 
+// LAYER: back end | controller | Loads games and news for the home page.
+/**
+ * Handles HTTP requests and prepares the HomeController page or workflow.
+ */
 @Controller
 public class HomeController {
 

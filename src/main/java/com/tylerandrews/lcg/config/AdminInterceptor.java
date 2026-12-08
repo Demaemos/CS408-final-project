@@ -10,6 +10,10 @@ import org.springframework.stereotype.Component;
 import com.tylerandrews.lcg.repository.UserRepository;
 import com.tylerandrews.lcg.model.User;
 
+// LAYER: back end | config | Blocks requests to admin routes from unauthorized users.
+/**
+ * Configures or initializes AdminInterceptor as part of the application context.
+ */
 @Component 
 public class AdminInterceptor implements HandlerInterceptor{
     

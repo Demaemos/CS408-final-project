@@ -5,6 +5,10 @@ import java.time.LocalDateTime;
 import java.util.ArrayList;
 import java.util.List;
 
+// LAYER: back end | model | Stores user credentials, role, and account details.
+/**
+ * Represents the User data stored and used by the application.
+ */
 @Entity
 @Table(name = "users")
 public class User {

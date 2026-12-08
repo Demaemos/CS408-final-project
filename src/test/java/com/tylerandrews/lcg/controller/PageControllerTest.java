@@ -39,6 +39,7 @@ import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.
 
 // Builds MockMvc from the full application context. Views are really
 // rendered, so a mistake in a Thymeleaf template fails these tests too.
+// LAYER: back end | test | Tests public pages, forms, comments, and job workflows.
 @SpringBootTest
 @Transactional
 class PageControllerTest {

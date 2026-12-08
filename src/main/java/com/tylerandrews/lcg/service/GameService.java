@@ -18,6 +18,10 @@ import java.util.Optional;
 import java.util.Set;
 import java.util.HashSet;
 
+// LAYER: back end | service | Searches, retrieves, and saves games with genres and platforms.
+/**
+ * Contains the application logic used to manage GameService behavior.
+ */
 @Service
 public class GameService {
 

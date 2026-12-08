@@ -5,6 +5,10 @@ import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.Pattern;
 import jakarta.validation.constraints.Size;
 
+// LAYER: back end | form | Carries username and email fields for profile updates.
+/**
+ * Carries validated form input for the ProfileForm workflow.
+ */
 public class ProfileForm {
 
     @NotBlank(message = "Username is required.")

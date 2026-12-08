@@ -32,6 +32,10 @@ import com.tylerandrews.lcg.service.UserService;
 // An admin account is created only when lcg.admin.password is set:
 //  - dev profile (./start.sh): application-dev.properties sets a throwaway password
 //  - production: set LCG_ADMIN_PASSWORD in /etc/lcg/app.env on the server
+// LAYER: back end | config | Seeds starter records and an optional admin account.
+/**
+ * Configures or initializes DataSeeder as part of the application context.
+ */
 @Component
 public class DataSeeder implements CommandLineRunner {
 
@@ -148,6 +152,7 @@ public class DataSeeder implements CommandLineRunner {
         );
 
         if (teamMemberRepository.count() == 0) {
+            // Seed the leadership and development team only when the table is empty.
             TeamMember t1 = new TeamMember();
             t1.setName("Alex Rivera");
             t1.setRoleTitle("Founder & Creative Director");
@@ -160,7 +165,25 @@ public class DataSeeder implements CommandLineRunner {
             t2.setBio("Builds the systems that hold everything together.");
             t2.setSortOrder(2);
 
-            teamMemberRepository.saveAll(List.of(t1, t2));
+            TeamMember t3 = new TeamMember();
+            t3.setName("Mia Chen");
+            t3.setRoleTitle("Art Director");
+            t3.setBio("Shapes the studio's visual identity and leads environment and character art.");
+            t3.setSortOrder(3);
+
+            TeamMember t4 = new TeamMember();
+            t4.setName("Jordan Kim");
+            t4.setRoleTitle("Narrative Designer");
+            t4.setBio("Creates characters, quests, and worlds that give every game a memorable story.");
+            t4.setSortOrder(4);
+
+            TeamMember t5 = new TeamMember();
+            t5.setName("Taylor Brooks");
+            t5.setRoleTitle("Community Manager");
+            t5.setBio("Connects players with the studio and keeps the community informed and involved.");
+            t5.setSortOrder(5);
+
+            teamMemberRepository.saveAll(List.of(t1, t2, t3, t4, t5));
         }
 
         if (newsPostRepository.count() == 0) {

@@ -4,6 +4,10 @@ import jakarta.validation.constraints.Email;
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.Size;
 
+// LAYER: back end | form | Validates contact details and message for support tickets.
+/**
+ * Carries validated form input for the SupportTicketForm workflow.
+ */
 public class SupportTicketForm {
 
     @NotBlank(message = "Enter your name.")

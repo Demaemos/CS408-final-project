@@ -5,6 +5,10 @@ import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.Pattern;
 import jakarta.validation.constraints.Size;
 
+// LAYER: back end | form | Validates new account details and password confirmation.
+/**
+ * Carries validated form input for the RegisterForm workflow.
+ */
 public class RegisterForm {
 
     @NotBlank(message = "Choose a username.")

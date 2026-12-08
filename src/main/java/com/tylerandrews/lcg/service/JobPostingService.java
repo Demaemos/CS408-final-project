@@ -9,6 +9,10 @@ import org.springframework.transaction.annotation.Transactional;
 import java.util.List;
 import java.util.Optional;
 
+// LAYER: back end | service | Searches and manages job postings.
+/**
+ * Contains the application logic used to manage JobPostingService behavior.
+ */
 @Service
 public class JobPostingService {
 

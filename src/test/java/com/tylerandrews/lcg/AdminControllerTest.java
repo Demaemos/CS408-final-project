@@ -29,6 +29,7 @@ import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.view;
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.content;
 
+// LAYER: back end | test | Tests admin access and management actions.
 @SpringBootTest
 @Transactional
 class AdminControllerTest {

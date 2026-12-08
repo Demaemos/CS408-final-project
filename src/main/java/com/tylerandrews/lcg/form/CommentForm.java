@@ -3,6 +3,10 @@ package com.tylerandrews.lcg.form;
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.Size;
 
+// LAYER: back end | form | Validates text submitted for a comment.
+/**
+ * Carries validated form input for the CommentForm workflow.
+ */
 public class CommentForm {
 
     @NotBlank(message = "Comment cannot be empty.")

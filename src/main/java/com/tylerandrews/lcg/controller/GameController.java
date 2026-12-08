@@ -25,6 +25,10 @@ import org.springframework.web.servlet.mvc.support.RedirectAttributes;
 import java.util.Optional;
 import java.util.Objects;
 
+// LAYER: back end | controller | Handles game catalog, detail, and comment requests.
+/**
+ * Handles HTTP requests and prepares the GameController page or workflow.
+ */
 @Controller
 public class GameController {
 

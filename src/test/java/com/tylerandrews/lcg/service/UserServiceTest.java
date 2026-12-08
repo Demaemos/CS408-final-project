@@ -10,6 +10,7 @@ import org.springframework.transaction.annotation.Transactional;
 
 import static org.assertj.core.api.Assertions.assertThat;
 
+// LAYER: back end | test | Tests user registration, authentication, and profile updates.
 @SpringBootTest
 @Transactional
 class UserServiceTest {
