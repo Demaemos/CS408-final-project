@@ -17,6 +17,7 @@ import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.Map;
 
+// LAYER: back end | service | Creates, moderates, and manages game and news comments.
 /**
  * Contains the application logic used to manage CommentService behavior.
  */

@@ -3,6 +3,7 @@ package com.tylerandrews.lcg.model;
 import jakarta.persistence.*;
 import java.time.LocalDateTime;
  
+// LAYER: back end | model | Stores job listing details and whether each role is open.
 /**
  * Represents the JobPosting data stored and used by the application.
  */

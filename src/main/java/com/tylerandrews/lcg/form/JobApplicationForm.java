@@ -5,6 +5,7 @@ import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.Size;
 import org.hibernate.validator.constraints.URL;
 
+// LAYER: back end | form | Validates applicant details and links for a job application.
 /**
  * Carries validated form input for the JobApplicationForm workflow.
  */

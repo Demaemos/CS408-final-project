@@ -4,6 +4,7 @@ import jakarta.persistence.*;
 import java.util.HashSet;
 import java.util.Set;
  
+// LAYER: back end | model | Stores platform names and their game relationships.
 /**
  * Represents the Platform data stored and used by the application.
  */

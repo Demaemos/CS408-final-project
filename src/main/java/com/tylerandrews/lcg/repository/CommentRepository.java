@@ -11,6 +11,7 @@ import org.springframework.data.jpa.repository.JpaRepository;
 
 import java.util.List;
 
+// LAYER: back end | repository | Provides database access to comments.
 /**
  * Provides persistence operations for CommentRepository records.
  */

@@ -9,6 +9,7 @@ import java.util.List;
 import java.util.Locale;
 import java.util.regex.Pattern;
 
+// LAYER: back end | service | Checks comment text against configured blocked terms.
 /**
  * Contains the application logic used to manage CommentModerationService behavior.
  */

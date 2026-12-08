@@ -5,6 +5,7 @@ import org.hibernate.annotations.OnDelete;
 import org.hibernate.annotations.OnDeleteAction;
 import java.time.LocalDateTime;
  
+// LAYER: back end | model | Stores support requests, status, and administrator notes.
 /**
  * Represents the SupportTicket data stored and used by the application.
  */

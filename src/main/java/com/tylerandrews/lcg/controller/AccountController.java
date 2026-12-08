@@ -20,6 +20,7 @@ import org.springframework.web.servlet.mvc.support.RedirectAttributes;
 
 import java.util.Optional;
 
+// LAYER: back end | controller | Handles account registration, login, profile, and deletion.
 /**
  * Handles HTTP requests and prepares the AccountController page or workflow.
  */

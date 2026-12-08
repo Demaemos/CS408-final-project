@@ -2,6 +2,7 @@ package com.tylerandrews.lcg.model;
  
 import jakarta.persistence.*;
  
+// LAYER: back end | model | Stores team member names, roles, bios, and display order.
 /**
  * Represents the TeamMember data stored and used by the application.
  */

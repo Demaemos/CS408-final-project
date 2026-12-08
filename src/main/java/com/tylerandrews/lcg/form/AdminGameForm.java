@@ -10,6 +10,7 @@ import java.time.LocalDate;
 import java.util.HashSet;
 import java.util.Set;
 
+// LAYER: back end | form | Validates game details submitted through admin forms.
 /**
  * Carries validated form input for the AdminGameForm workflow.
  */

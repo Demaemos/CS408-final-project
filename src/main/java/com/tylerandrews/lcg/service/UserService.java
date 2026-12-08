@@ -7,6 +7,7 @@ import org.springframework.stereotype.Service;
 
 import java.util.Optional;
 
+// LAYER: back end | service | Registers, authenticates, updates, and deletes user accounts.
 /**
  * Contains the application logic used to manage UserService behavior.
  */

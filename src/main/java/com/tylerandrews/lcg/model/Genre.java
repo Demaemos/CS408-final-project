@@ -4,6 +4,7 @@ import jakarta.persistence.*;
 import java.util.HashSet;
 import java.util.Set;
  
+// LAYER: back end | model | Stores game genre names and their game relationships.
 /**
  * Represents the Genre data stored and used by the application.
  */

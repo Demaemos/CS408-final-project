@@ -32,6 +32,7 @@ import com.tylerandrews.lcg.service.UserService;
 // An admin account is created only when lcg.admin.password is set:
 //  - dev profile (./start.sh): application-dev.properties sets a throwaway password
 //  - production: set LCG_ADMIN_PASSWORD in /etc/lcg/app.env on the server
+// LAYER: back end | config | Seeds starter records and an optional admin account.
 /**
  * Configures or initializes DataSeeder as part of the application context.
  */

@@ -26,6 +26,7 @@ import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.
 
 // Each test runs inside a transaction that is rolled back afterward,
 // so the accounts created here never leak between tests.
+// LAYER: back end | test | Tests account registration, login, profile, and deletion flows.
 @SpringBootTest
 @Transactional
 class AccountFlowTest {

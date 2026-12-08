@@ -14,6 +14,7 @@ import java.time.LocalDateTime;
 import java.util.Locale;
 import java.util.Optional;
 
+// LAYER: back end | service | Submits, searches, and updates support tickets.
 /**
  * Contains the application logic used to manage SupportTicketService behavior.
  */

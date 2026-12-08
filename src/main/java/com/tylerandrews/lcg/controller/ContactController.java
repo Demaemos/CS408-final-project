@@ -13,6 +13,7 @@ import org.springframework.web.bind.annotation.ModelAttribute;
 import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.servlet.mvc.support.RedirectAttributes;
 
+// LAYER: back end | controller | Displays and submits support tickets.
 /**
  * Handles HTTP requests and prepares the ContactController page or workflow.
  */

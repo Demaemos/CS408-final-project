@@ -1,3 +1,4 @@
+/* LAYER: front end | styles | Defines shared site colors, layout, and component styles. */
 :root {
     color-scheme: dark;
     --lcg-bg: #14161a;

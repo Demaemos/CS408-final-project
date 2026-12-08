@@ -2,6 +2,7 @@ package com.tylerandrews.lcg.form;
 
 import jakarta.validation.constraints.NotBlank;
 
+// LAYER: back end | form | Validates username or email and password for login.
 /**
  * Carries validated form input for the LoginForm workflow.
  */

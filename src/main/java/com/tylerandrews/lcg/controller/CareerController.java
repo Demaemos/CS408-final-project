@@ -20,6 +20,7 @@ import org.springframework.web.servlet.mvc.support.RedirectAttributes;
 
 import java.util.Optional;
 
+// LAYER: back end | controller | Handles job browsing and job application actions.
 /**
  * Handles HTTP requests and prepares the CareerController page or workflow.
  */

@@ -8,6 +8,7 @@ import org.springframework.transaction.annotation.Transactional;
 
 import static org.assertj.core.api.Assertions.assertThat;
 
+// LAYER: back end | test | Tests seeded game records and slug lookups.
 @SpringBootTest
 @Transactional
 class GameRepositoryTest {

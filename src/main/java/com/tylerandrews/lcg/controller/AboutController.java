@@ -5,6 +5,7 @@ import org.springframework.stereotype.Controller;
 import org.springframework.ui.Model;
 import org.springframework.web.bind.annotation.GetMapping;
 
+// LAYER: back end | controller | Loads the ordered team list for the about page.
 /**
  * Handles HTTP requests and prepares the AboutController page or workflow.
  */

@@ -3,6 +3,7 @@ package com.tylerandrews.lcg.model;
 import jakarta.persistence.*;
 import java.time.LocalDateTime;
  
+// LAYER: back end | model | Stores news article text, author, tags, and image.
 /**
  * Represents the NewsPost data stored and used by the application.
  */

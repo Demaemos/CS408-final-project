@@ -5,6 +5,7 @@ import java.time.LocalDateTime;
 import java.util.ArrayList;
 import java.util.List;
  
+// LAYER: back end | model | Stores threaded comments linked to users, games, or news posts.
 /**
  * Represents the Comment data stored and used by the application.
  */

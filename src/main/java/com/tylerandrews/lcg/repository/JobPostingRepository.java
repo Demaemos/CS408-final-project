@@ -7,6 +7,7 @@ import org.springframework.data.repository.query.Param;
 
 import java.util.List;
  
+// LAYER: back end | repository | Provides database access to job postings.
 /**
  * Provides persistence operations for JobPostingRepository records.
  */

@@ -1,5 +1,6 @@
 package com.tylerandrews.lcg.config;
 
+// LAYER: back end | config | Defines names for user values stored in the session.
 /** Names of the values stored in the HTTP session after a successful login. */
 public final class SessionKeys {
 

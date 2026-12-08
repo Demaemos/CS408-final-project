@@ -3,6 +3,7 @@ package com.tylerandrews.lcg.model;
 import jakarta.persistence.*;
 import java.time.LocalDateTime;
  
+// LAYER: back end | model | Stores applicant details, status, and application reference.
 /**
  * Represents the JobApplication data stored and used by the application.
  */

@@ -6,6 +6,7 @@ import org.springframework.data.jpa.repository.JpaSpecificationExecutor;
 
 import java.util.Optional;
 
+// LAYER: back end | repository | Persists games and supports catalog search queries.
 /**
  * Provides persistence operations for GameRepository records.
  */

@@ -9,6 +9,7 @@ import org.springframework.data.repository.query.Param;
 
 import java.time.LocalDateTime;
 
+// LAYER: back end | repository | Provides database access to support tickets.
 /**
  * Provides persistence operations for SupportTicketRepository records.
  */

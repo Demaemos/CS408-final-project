@@ -26,6 +26,7 @@ import org.springframework.web.servlet.mvc.support.RedirectAttributes;
 import java.util.Optional;
 import java.util.Objects;
 
+// LAYER: back end | controller | Handles news search, article detail, and comments.
 /**
  * Handles HTTP requests and prepares the NewsController page or workflow.
  */

@@ -3,6 +3,7 @@ package com.tylerandrews.lcg.form;
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.Size;
 
+// LAYER: back end | form | Carries job posting fields submitted by administrators.
 /**
  * Carries validated form input for the AdminJobForm workflow.
  */
