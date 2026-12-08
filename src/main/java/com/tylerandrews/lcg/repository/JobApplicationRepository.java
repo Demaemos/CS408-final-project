@@ -9,6 +9,9 @@ import org.springframework.data.repository.query.Param;
 import java.util.List;
 import java.util.Optional;
 
+/**
+ * Provides persistence operations for JobApplicationRepository records.
+ */
 public interface JobApplicationRepository extends JpaRepository<JobApplication, Long> {
 
     List<JobApplication> findByJobOrderBySubmittedAtDesc(JobPosting job);

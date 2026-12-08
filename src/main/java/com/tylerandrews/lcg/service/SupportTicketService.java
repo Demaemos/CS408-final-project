@@ -14,6 +14,9 @@ import java.time.LocalDateTime;
 import java.util.Locale;
 import java.util.Optional;
 
+/**
+ * Contains the application logic used to manage SupportTicketService behavior.
+ */
 @Service
 public class SupportTicketService {
 

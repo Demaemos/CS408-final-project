@@ -17,6 +17,9 @@ import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.Map;
 
+/**
+ * Contains the application logic used to manage CommentService behavior.
+ */
 @Service
 public class CommentService {
 

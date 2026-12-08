@@ -2,6 +2,9 @@ package com.tylerandrews.lcg.form;
 
 import jakarta.validation.constraints.NotBlank;
 
+/**
+ * Carries validated form input for the AdminNewsForm workflow.
+ */
 public class AdminNewsForm {
 
     @NotBlank(message = "Title is required.")

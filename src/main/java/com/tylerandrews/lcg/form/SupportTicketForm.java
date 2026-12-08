@@ -4,6 +4,9 @@ import jakarta.validation.constraints.Email;
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.Size;
 
+/**
+ * Carries validated form input for the SupportTicketForm workflow.
+ */
 public class SupportTicketForm {
 
     @NotBlank(message = "Enter your name.")

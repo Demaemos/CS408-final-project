@@ -10,6 +10,9 @@ import org.springframework.stereotype.Component;
 import com.tylerandrews.lcg.repository.UserRepository;
 import com.tylerandrews.lcg.model.User;
 
+/**
+ * Configures or initializes AdminInterceptor as part of the application context.
+ */
 @Component 
 public class AdminInterceptor implements HandlerInterceptor{
     

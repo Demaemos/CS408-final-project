@@ -2,6 +2,9 @@ package com.tylerandrews.lcg.model;
  
 import jakarta.persistence.*;
  
+/**
+ * Represents the TeamMember data stored and used by the application.
+ */
 @Entity
 @Table(name = "team_members")
 public class TeamMember {

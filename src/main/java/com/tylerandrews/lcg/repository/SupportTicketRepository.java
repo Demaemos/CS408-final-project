@@ -9,6 +9,9 @@ import org.springframework.data.repository.query.Param;
 
 import java.time.LocalDateTime;
 
+/**
+ * Provides persistence operations for SupportTicketRepository records.
+ */
 public interface SupportTicketRepository extends JpaRepository<SupportTicket, Long> {
 
     @Query("""

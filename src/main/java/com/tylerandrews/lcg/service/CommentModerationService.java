@@ -9,6 +9,9 @@ import java.util.List;
 import java.util.Locale;
 import java.util.regex.Pattern;
 
+/**
+ * Contains the application logic used to manage CommentModerationService behavior.
+ */
 @Service
 public class CommentModerationService {
 

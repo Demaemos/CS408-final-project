@@ -5,6 +5,9 @@ import org.hibernate.annotations.OnDelete;
 import org.hibernate.annotations.OnDeleteAction;
 import java.time.LocalDateTime;
  
+/**
+ * Represents the SupportTicket data stored and used by the application.
+ */
 @Entity
 @Table(name = "support_tickets")
 public class SupportTicket {

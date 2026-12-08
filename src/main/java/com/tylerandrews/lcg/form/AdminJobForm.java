@@ -3,6 +3,9 @@ package com.tylerandrews.lcg.form;
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.Size;
 
+/**
+ * Carries validated form input for the AdminJobForm workflow.
+ */
 public class AdminJobForm {
 
     @NotBlank(message = "Title is required.")

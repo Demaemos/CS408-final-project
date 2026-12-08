@@ -18,6 +18,9 @@ import java.util.Optional;
 import java.util.Set;
 import java.util.HashSet;
 
+/**
+ * Contains the application logic used to manage GameService behavior.
+ */
 @Service
 public class GameService {
 

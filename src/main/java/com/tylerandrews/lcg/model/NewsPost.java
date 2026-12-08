@@ -3,6 +3,9 @@ package com.tylerandrews.lcg.model;
 import jakarta.persistence.*;
 import java.time.LocalDateTime;
  
+/**
+ * Represents the NewsPost data stored and used by the application.
+ */
 @Entity
 @Table(name = "news_posts")
 public class NewsPost {

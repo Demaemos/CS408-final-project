@@ -6,6 +6,9 @@ import org.springframework.stereotype.Controller;
 import org.springframework.ui.Model;
 import org.springframework.web.bind.annotation.GetMapping;
 
+/**
+ * Handles HTTP requests and prepares the HomeController page or workflow.
+ */
 @Controller
 public class HomeController {
 

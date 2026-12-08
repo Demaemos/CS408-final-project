@@ -4,6 +4,9 @@ import jakarta.persistence.*;
 import java.util.HashSet;
 import java.util.Set;
  
+/**
+ * Represents the Genre data stored and used by the application.
+ */
 @Entity
 @Table(name = "genres")
 public class Genre {

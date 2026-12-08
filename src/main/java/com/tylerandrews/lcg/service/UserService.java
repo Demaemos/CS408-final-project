@@ -7,6 +7,9 @@ import org.springframework.stereotype.Service;
 
 import java.util.Optional;
 
+/**
+ * Contains the application logic used to manage UserService behavior.
+ */
 @Service
 public class UserService {
 

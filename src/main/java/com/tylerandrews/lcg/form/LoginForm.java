@@ -2,6 +2,9 @@ package com.tylerandrews.lcg.form;
 
 import jakarta.validation.constraints.NotBlank;
 
+/**
+ * Carries validated form input for the LoginForm workflow.
+ */
 public class LoginForm {
 
     @NotBlank(message = "Enter your username or email.")

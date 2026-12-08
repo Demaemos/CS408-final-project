@@ -7,6 +7,9 @@ import java.util.HashSet;
 import java.util.List;
 import java.util.Set;
  
+/**
+ * Represents the Game data stored and used by the application.
+ */
 @Entity
 @Table(name = "games")
 public class Game {

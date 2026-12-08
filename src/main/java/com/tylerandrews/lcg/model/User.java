@@ -5,6 +5,9 @@ import java.time.LocalDateTime;
 import java.util.ArrayList;
 import java.util.List;
 
+/**
+ * Represents the User data stored and used by the application.
+ */
 @Entity
 @Table(name = "users")
 public class User {

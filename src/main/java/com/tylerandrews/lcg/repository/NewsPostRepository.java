@@ -9,6 +9,9 @@ import org.springframework.data.repository.query.Param;
 
 import java.util.Optional;
 
+/**
+ * Provides persistence operations for NewsPostRepository records.
+ */
 public interface NewsPostRepository extends JpaRepository<NewsPost, Long> {
     Page<NewsPost> findAllByOrderByPublishedAtDesc(Pageable pageable);
 

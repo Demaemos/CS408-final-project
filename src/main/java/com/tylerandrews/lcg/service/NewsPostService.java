@@ -14,6 +14,9 @@ import java.util.Locale;
 import java.util.Optional;
 import java.util.Set;
 
+/**
+ * Contains the application logic used to manage NewsPostService behavior.
+ */
 @Service
 public class NewsPostService {
 

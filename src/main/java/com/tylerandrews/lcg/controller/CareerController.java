@@ -20,6 +20,9 @@ import org.springframework.web.servlet.mvc.support.RedirectAttributes;
 
 import java.util.Optional;
 
+/**
+ * Handles HTTP requests and prepares the CareerController page or workflow.
+ */
 @Controller
 public class CareerController {
 

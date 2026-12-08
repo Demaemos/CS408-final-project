@@ -10,6 +10,9 @@ import java.time.LocalDate;
 import java.util.HashSet;
 import java.util.Set;
 
+/**
+ * Carries validated form input for the AdminGameForm workflow.
+ */
 public class AdminGameForm {
 
     @NotBlank(message = "Title is required.")

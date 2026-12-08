@@ -11,6 +11,9 @@ import java.util.List;
 import java.util.Optional;
 import java.util.Random;
 
+/**
+ * Contains the application logic used to manage JobApplicationService behavior.
+ */
 @Service
 public class JobApplicationService {
 
