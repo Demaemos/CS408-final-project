@@ -42,6 +42,7 @@ body {
 
 body > main { flex: 1; }
 .navbar { background: var(--lcg-surface) !important; }
+.navbar-logo { height: 2.5rem; width: auto; }
 .home-hero { background: linear-gradient(130deg, var(--lcg-teal), var(--lcg-bg) 72%) !important; }
 .navbar-brand { letter-spacing: .025em; }
 .nav-link { color: var(--lcg-text) !important; }
